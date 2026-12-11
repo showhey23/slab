@@ -78,11 +78,11 @@
 | ID | 出典 | 取得日 | 確定した事実 |
 |---|---|---|---|
 | `P-DOC-01` | Models overview<br>[https://platform.claude.com/docs/en/models/overview](https://platform.claude.com/docs/en/models/overview) | 2026-12-11 | 現行ラインナップ、コンテキスト長、レイテンシ序列、モデルID |
-| `P-DOC-02` | Pricing<br>[https://platform.claude.com/docs/en/about-claude/pricing](https://platform.claude.com/docs/en/about-claude/pricing) | 2026-08-26 | 単価、バッチ50%割引、プロンプトキャッシュ倍率 |
-| `P-DOC-03` | Batch processing<br>[https://platform.claude.com/docs/en/build-with-claude/batch-processing](https://platform.claude.com/docs/en/build-with-claude/batch-processing) | 2026-08-26 | バッチAPIの制限・期限・`custom_id`・結果順序 |
-| `P-DOC-04` | Tool use with Claude<br>[https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) | 2026-08-26 | `tool_use` / `tool_result` の往復、`tool_choice`、クライアント/サーバーツールの区別 |
-| `P-DOC-05` | Prompting best practices<br>[https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) | 2026-08-26 | プロンプト技法の公式リファレンス（明確・文脈・例示・XML構造・ロール・思考・エージェント系） |
-| `P-DOC-06` | Prompt engineering overview<br>[https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | 2026-08-26 | プロンプトエンジニアリング着手前の前提（成功基準の定義・評価の用意） |
+| `P-DOC-02` | Pricing<br>[https://platform.claude.com/docs/en/about-claude/pricing](https://platform.claude.com/docs/en/about-claude/pricing) | 2026-12-11 | 単価、バッチ50%割引、プロンプトキャッシュ倍率 |
+| `P-DOC-03` | Batch processing<br>[https://platform.claude.com/docs/en/build-with-claude/batch-processing](https://platform.claude.com/docs/en/build-with-claude/batch-processing) | 2026-12-11 | バッチAPIの制限・期限・`custom_id`・結果順序 |
+| `P-DOC-04` | Tool use with Claude<br>[https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) | 2026-12-11 | `tool_use` / `tool_result` の往復、`tool_choice`、クライアント/サーバーツールの区別 |
+| `P-DOC-05` | Prompting best practices<br>[https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) | 2026-12-11 | プロンプト技法の公式リファレンス（明確・文脈・例示・XML構造・ロール・思考・エージェント系） |
+| `P-DOC-06` | Prompt engineering overview<br>[https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | 2026-12-11 | プロンプトエンジニアリング着手前の前提（成功基準の定義・評価の用意） |
 
 **モデルラインナップ**（`P-DOC-01`、2026-12-11 時点）
 
@@ -102,31 +102,32 @@
 | `P-DOC-37` | [Use skills in Claude — Claude Help Center](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | Skills は全プランで使え、コード実行が要る。共有は Team / Enterprise |
 | `P-DOC-38` | [Use incognito chats — Claude Help Center](https://support.claude.com/en/articles/12260368-use-incognito-chats) | シークレットチャットは履歴・メモリに残らない。既定30日保持。Project では使えない |
 | `P-DOC-39` | [Change the model, effort, and thinking settings — Claude Help Center](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) | effort の5段階、thinking が常に有効なモデル |
+| `P-DOC-41` | [Define tools — Claude Platform Docs](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools) | `tool_choice` の `any`・強制は Fable 5.2・Opus 5.5・Sonnet 5.5 などで 400 エラー。Haiku 5.5 は対応 |
 
 `P-DOC-15` は Hooks guide（https://code.claude.com/docs/en/hooks-guide）も参照した。
 
-公式のコスト最適化指針（`P-DOC-02`）:
-> "Choose Haiku for simple tasks, Sonnet for most production workloads, and Opus for the most complex reasoning"
+公式のコスト最適化指針（`P-DOC-02`、2026-12-11 更新）：まず **Opus 5.5** から始め、effort を下げる・Sonnet 5.5・Haiku 5.5 を試して、**仕事1件あたりの費用**で比べる。旧記述（単純な仕事は Haiku、多くは Sonnet、最も複雑なものは Opus）は現行のページに無い。
+プロンプトキャッシュの読み取りは、Fable 5.2 が基準の 0.025 倍、Opus 5.5・Sonnet 5.5 が 0.05 倍、その他は 0.1 倍。Haiku 5.5 は 100,000 トークンを超えるプロンプトで単価が上がる。
 
 **バッチAPI**（`P-DOC-03`）
 - 入力・出力とも**標準価格の50%**
 - 1バッチあたり 100,000 リクエストまたは 256 MB のいずれか先に到達する方が上限
 - 多くは1時間以内に完了するが、**24時間で期限切れ**。結果は作成から**29日間**取得可能
 - 結果は**任意の順序**で返る → `custom_id`（1–64文字、`^[a-zA-Z0-9_-]{1,64}$`）で突合すること
-- バッチで**使えない**パラメータ：`stream: true`、`speed`（Fast mode）、`store`/`previous_thread_event_id`、`cache_hint`/`context_hint`、`max_tokens: 0`
+- バッチで**使えない**パラメータ（2026-12-11 更新）：`stream: true`、`speed`（Fast mode）、`fallbacks`、`max_tokens: 0`、Async tools（`tool_result` の `status`、`wait_20261101`）
 
 ### 3.2 Claude Code
 
 | ID | 出典 | 取得日 | 確定した事実 |
 |---|---|---|---|
 | `P-DOC-10` | How Claude remembers your project（memory）<br>[https://code.claude.com/docs/en/memory](https://code.claude.com/docs/en/memory) | 2026-12-11 | CLAUDE.md 階層・`@import`・`.claude/rules/` の `paths` フロントマター・`/memory` |
-| `P-DOC-11` | Extend Claude with skills<br>[https://code.claude.com/docs/en/skills](https://code.claude.com/docs/en/skills) | 2026-08-26 | SKILL.md フロントマター全項目、`context: fork`、スキルの配置場所と優先順位 |
+| `P-DOC-11` | Extend Claude with skills<br>[https://code.claude.com/docs/en/skills](https://code.claude.com/docs/en/skills) | 2026-12-11 | SKILL.md フロントマター全項目、`context: fork`、スキルの配置場所と優先順位 |
 | `P-DOC-12` | CLI reference<br>[https://code.claude.com/docs/en/cli-reference](https://code.claude.com/docs/en/cli-reference) | 2026-12-11 | `-p/--print`、`--output-format`、`--json-schema`、`--resume`、`--fork-session` 等 |
-| `P-DOC-13` | Connect Claude Code to tools via MCP<br>[https://code.claude.com/docs/en/mcp](https://code.claude.com/docs/en/mcp) | 2026-08-26 | MCP スコープ3種と保存先、環境変数展開、ツール名前空間 |
-| `P-DOC-14` | Create custom subagents<br>[https://code.claude.com/docs/en/sub-agents](https://code.claude.com/docs/en/sub-agents) | 2026-08-26 | サブエージェント定義の配置と優先順位、継承するもの/しないもの、Explore サブエージェント |
-| `P-DOC-15` | Hooks reference<br>[https://code.claude.com/docs/en/hooks](https://code.claude.com/docs/en/hooks) | 2026-08-26 | 全フックイベント名、ブロック・改変が可能なイベントと方法 |
+| `P-DOC-13` | Connect Claude Code to tools via MCP<br>[https://code.claude.com/docs/en/mcp](https://code.claude.com/docs/en/mcp) | 2026-12-11 | MCP スコープ3種と保存先、環境変数展開、ツール名前空間 |
+| `P-DOC-14` | Create custom subagents<br>[https://code.claude.com/docs/en/sub-agents](https://code.claude.com/docs/en/sub-agents) | 2026-12-11 | サブエージェント定義の配置と優先順位、継承するもの/しないもの、Explore サブエージェント |
+| `P-DOC-15` | Hooks reference<br>[https://code.claude.com/docs/en/hooks](https://code.claude.com/docs/en/hooks) | 2026-12-11 | 全フックイベント名、ブロック・改変が可能なイベントと方法 |
 | `P-DOC-16` | Configure permissions<br>[https://code.claude.com/docs/en/permissions](https://code.claude.com/docs/en/permissions) | 2026-12-11 | パーミッションモード一覧、plan モードの挙動 |
-| `P-DOC-17` | Explore the context window<br>[https://code.claude.com/docs/en/context-window](https://code.claude.com/docs/en/context-window) | 2026-08-26 | セッション開始時に何がコンテキストへ載るか、`/compact` |
+| `P-DOC-17` | Explore the context window<br>[https://code.claude.com/docs/en/context-window](https://code.claude.com/docs/en/context-window) | 2026-12-11 | セッション開始時に何がコンテキストへ載るか、`/compact` |
 
 **CLAUDE.md 階層**（`P-DOC-10`、広い順＝読み込み順）
 
@@ -150,24 +151,27 @@
 | Project | 現在のプロジェクトのみ | **はい** | プロジェクトルートの `.mcp.json` |
 | User | 全プロジェクト | いいえ | `~/.claude.json` |
 
-- 優先順位：Local → Project → User
+- 優先順位：Local → Project → User → プラグイン → claude.ai コネクタ（`claude -p`・Agent SDK・VS Code ではコネクタがプラグインより上）。組織の管理設定で配るサーバーは最優先
+- **tool search が既定で有効**：起動時はツール名とサーバーの説明だけを読み、定義は要るときに読む
 - `${VAR}` による環境変数展開に対応。`${VAR:-default}` の既定値構文も使える
 - プロジェクトスコープの `.mcp.json` サーバーは**対話セッションでの承認が必要**
 
 **SKILL.md フロントマター（抜粋）**（`P-DOC-11`）
-`name` / `description` / `when_to_use` / `argument-hint` / `arguments` / `disable-model-invocation` / `user-invocable` / `allowed-tools` / `disallowed-tools` / `model` / `effort` / `context`（`fork`）/ `agent` / `background` / `hooks` / `paths` / `shell` / `metadata` / `license` / `compatibility`
+`name` / `description` / `when_to_use` / `argument-hint` / `arguments` / `disable-model-invocation` / `user-invocable` / `allowed-tools` / `disallowed-tools` / `model` / `effort` / `context`（`fork`。既定でバックグラウンド実行）/ `agent` / `background` / `hooks` / `paths` / `shell` / `metadata` / `license` / `compatibility`
 
 ### 3.3 Claude Agent SDK
 
 | ID | 出典 | 取得日 | 確定した事実 |
 |---|---|---|---|
-| `P-DOC-20` | Agent SDK overview<br>[https://code.claude.com/docs/en/agent-sdk/overview](https://code.claude.com/docs/en/agent-sdk/overview) | 2026-08-26 | Agent SDK の位置づけ、CLI / Client SDK / Managed Agents との使い分け |
-| `P-DOC-21` | Subagents in the SDK<br>[https://code.claude.com/docs/en/agent-sdk/subagents](https://code.claude.com/docs/en/agent-sdk/subagents) | 2026-08-26 | `AgentDefinition` の全フィールド、`allowedTools` への Agent 追加、継承しないもの |
-| `P-DOC-22` | Work with sessions<br>[https://code.claude.com/docs/en/agent-sdk/sessions](https://code.claude.com/docs/en/agent-sdk/sessions) | 2026-08-26 | `resume` / `continue` / `fork_session`(`forkSession`) の違い |
+| `P-DOC-20` | Agent SDK overview<br>[https://code.claude.com/docs/en/agent-sdk/overview](https://code.claude.com/docs/en/agent-sdk/overview) | 2026-12-11 | Agent SDK の位置づけ、CLI / Client SDK / Managed Agents との使い分け |
+| `P-DOC-21` | Subagents in the SDK<br>[https://code.claude.com/docs/en/agent-sdk/subagents](https://code.claude.com/docs/en/agent-sdk/subagents) | 2026-12-11 | `AgentDefinition` の全フィールド、`allowedTools` への Agent 追加、継承しないもの |
+| `P-DOC-22` | Work with sessions<br>[https://code.claude.com/docs/en/agent-sdk/sessions](https://code.claude.com/docs/en/agent-sdk/sessions) | 2026-12-11 | `resume` / `continue` / `fork_session`(`forkSession`) の違い |
 
 **`AgentDefinition` のフィールド**（`P-DOC-21`）
 必須：`description`、`prompt`
-任意：`tools`、`disallowedTools`、`model`、`skills`、`memory`、`mcpServers`、`initialPrompt`、`maxTurns`、`background`、`effort`、`permissionMode`
+任意：`tools`、`disallowedTools`、`model`、`skills`、`memory`、`mcpServers`、`initialPrompt`、`maxTurns`、`autoCompactWindow`（TypeScript のみ）、`background`、`omitClaudeMd`（TypeScript のみ）、`effort`、`permissionMode`
+
+2026-12-11 に追加で確認：サブエージェントは既定で**バックグラウンド**で動く。会話を写す **fork**（`subagent_type: "fork"`）だけは親の会話を引き継ぐ。入れ子は既定で3層まで
 
 **サブエージェントが受け取るもの／受け取らないもの**（`P-DOC-21`）
 
@@ -223,7 +227,7 @@
 
 | # | 論点 | 試験ガイド（P-EXAM） | 現行ドキュメント（P-DOC） | 教材での扱い |
 |---|---|---|---|---|
-| D-1 | サブエージェント起動ツール名 | `Task` ツール。`allowedTools` に `"Task"` を含める必要がある（`P-EXAM-02` TS 1.3） | **v2.1.63 で `"Task"` から `"Agent"` へ改名**。現行 SDK は `tool_use` に `"Agent"` を出すが、`system:init` のツール一覧と `permission_denials[].tool_name` では今も `"Task"` を使う（`P-DOC-21`） | 試験では **Task** を選ぶ。実務では両方を照合する必要がある旨を注記 |
+| D-1 | サブエージェント起動ツール名 | `Task` ツール。`allowedTools` に `"Task"` を含める必要がある（`P-EXAM-02` TS 1.3） | **v2.1.63 で `"Task"` から `"Agent"` へ改名**。現行 SDK は `tool_use` に `"Agent"` を出すが、`system:init` のツール一覧では今も `"Task"` と出る（`permission_denials` の記述は現行のページで確認できず、削除した）（`P-DOC-21`） | 試験では **Task** を選ぶ。実務では両方を照合する必要がある旨を注記 |
 | D-2 | カスタムスラッシュコマンド | `.claude/commands/`（プロジェクト）と `~/.claude/commands/`（個人）（`P-EXAM-02` TS 3.2） | **カスタムコマンドはスキルに統合済み。**`.claude/commands/deploy.md` と `.claude/skills/deploy/SKILL.md` はどちらも `/deploy` を作る。既存の `.claude/commands/` はそのまま動作する（`P-DOC-11`） | 試験では `.claude/commands/` が正解。統合の事実は補足として記載 |
 | D-3 | バッチAPIとツール呼び出し | 「The batch API does not support multi-turn tool calling within a single request（リクエスト中にツールを実行して結果を返せない）」（`P-EXAM-02` TS 4.5） | 「Tool use, including all server tools」「Multi-turn conversations」はバッチ可能（`P-DOC-03`） | **矛盾ではない。**バッチ不可なのは*クライアント側*ツールの往復。サーバーツールは Anthropic 側で実行されるため可。この読み分けを明示 |
 | D-4 | バッチの処理時間 | 「up to 24-hour processing window, no guaranteed latency SLA」（`P-EXAM-02`） | 「most batches finishing in less than 1 hour」だが**24時間で期限切れ**（`P-DOC-03`） | 設計判断の根拠は「SLA がないこと」。試験ガイドの記述と整合 |
@@ -231,6 +235,10 @@
 | D-6 | スケジュール変更期限 | OnVUE は1時間前、テストセンターは48時間前（`P-EXAM-01` §9） | 同じ（`P-EXAM-04`） | **解消。**旧版の「24時間前」は古い |
 | D-7 | 結果通知の粒度 | Associate・Architect とも、合否＋スコア＋ドメイン別正答率（`P-EXAM-01`／`P-EXAM-02` v1.2） | — | **解消。**S-02 の報告は現行の試験ガイドと一致する |
 | D-8 | モデル階層 | v1.1 は「モデルの階層と effort」とだけ述べ、名前を挙げない（`P-EXAM-01` D3） | Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5（`P-DOC-01`） | 仕事に合う階層を選ぶ考え方で教える |
+| D-9 | `tool_choice` の強制 | `any` と特定ツールの強制で、必ずツールを呼ばせる（`P-EXAM-02` TS 2.3・4.3） | **Fable 5.2・Opus 5.5・Sonnet 5.5 などでは 400 エラー**。`auto`＋strict か structured outputs を使う（`P-DOC-41`） | 試験では試験ガイド。教科書とクイズの解説に注記 |
+| D-10 | スキルの `allowed-tools` | ツールを**制限する**（`P-EXAM-02` TS 3.2） | **確認なしで使ってよい**ツールの指定。制限は `disallowed-tools`（`P-DOC-11`） | 同上 |
+| D-11 | `/memory` | 読み込まれたファイルを確かめる（`P-EXAM-02` TS 3.1） | 一覧と編集。読み込み状況は `/context`（`P-DOC-10`・`P-DOC-17`） | 差分表に記載 |
+| D-12 | MCP ツールの定義 | 接続時にすべて見つかり、コンテキストを使う（`P-EXAM-02` TS 2.4・5.1） | Claude Code は tool search で後から読む（`P-DOC-13`） | 差分表と 5.1 に記載 |
 
 ### Associate 試験ガイド v1.0 → v1.1 の差分（`P-EXAM-07` vs `P-EXAM-01`、2026-12-11 照合）
 
@@ -263,18 +271,19 @@
 
 | ID | 出典 | 取得日 | 引用する範囲 |
 |---|---|---|---|
-| `S-01` | re:cinq Blog「Claude Certified Architect (Foundations) Exam: A Study Guide and How I Passed」<br>[https://re-cinq.com/blog/claude-certified-architect-foundations-exam](https://re-cinq.com/blog/claude-certified-architect-foundations-exam) | 2026-08-26 | 受験体験（設問の言い回し、CI/CD の出題感） |
-| `S-02` | Very Good Ventures「Passing the Claude Certified Architect Exam: A 738 Story」<br>[https://verygood.ventures/blog/passing-the-claude-certified-architect-exam/](https://verygood.ventures/blog/passing-the-claude-certified-architect-exam/) | 2026-08-26 | 受験体験（スコア内訳、ブロック構造） |
-| `S-03` | Matthew Purcell「The Claude certification exams: an honest review」<br>[https://www.linkedin.com/pulse/claude-certification-exams-honest-review-matthew-purcell-byo2e](https://www.linkedin.com/pulse/claude-certification-exams-honest-review-matthew-purcell-byo2e) | 2026-08-26 | **Associate 受験体験**（所要時間、設問のペルソナ設定、難易度の感触）。⚠ 著者は自作の模擬試験を販売しており**利益相反がある** |
-| `S-04` | alphajinsei「Claude certification 全冠 #ClaudeCode」<br>[https://qiita.com/alphajinsei/items/b8e54e2c6a860df8808f](https://qiita.com/alphajinsei/items/b8e54e2c6a860df8808f) | 2026-08-26 | **Associate を含む4試験の受験体験**（スコア、難易度序列、他試験との出題範囲の違い） |
-| `S-05` | サーバーワークスエンジニアブログ「Claude認定資格が4種類に拡大 — Associate/Developer/Architect Foundations/Architect Professional を試験ガイドから比較する」（2026-07-09）<br>[https://blog.serverworks.co.jp/anthropic-claude-certification-overview-2026-07-09](https://blog.serverworks.co.jp/anthropic-claude-certification-overview-2026-07-09) | 2026-08-26 | 4試験の比較。**一次情報の再掲部分（配点・価格・階層加算）の照合に使用** |
-| `S-06` | 佐藤賢治「Anthropic公式資格「CCAO-F」の勉強を始めた話 ― Claudeと一緒に合格ロードマップを作った」（note・2026-07-13）<br>[https://note.com/horizon_it00/n/n1f377d65406d](https://note.com/horizon_it00/n/n1f377d65406d) | 2026-08-26 | **未合格者による学習計画の記録**（合格体験記ではない点に注意）。日本語話者にとっての英語の壁 |
+| `S-01` | re:cinq Blog「Claude Certified Architect (Foundations) Exam: A Study Guide and How I Passed」<br>[https://re-cinq.com/blog/claude-certified-architect-foundations-exam](https://re-cinq.com/blog/claude-certified-architect-foundations-exam) | 2026-12-11 | 受験体験（設問の言い回し、CI/CD の出題感） |
+| `S-02` | Very Good Ventures「Passing the Claude Certified Architect Exam: A 738 Story」<br>[https://verygood.ventures/blog/passing-the-claude-certified-architect-exam/](https://verygood.ventures/blog/passing-the-claude-certified-architect-exam/) | 2026-12-11 | 受験体験（スコア内訳、ブロック構造） |
+| `S-03` | Matthew Purcell「The Claude certification exams: an honest review」<br>[https://www.linkedin.com/pulse/claude-certification-exams-honest-review-matthew-purcell-byo2e](https://www.linkedin.com/pulse/claude-certification-exams-honest-review-matthew-purcell-byo2e) | 2026-12-11 | **Associate 受験体験**（所要時間、設問のペルソナ設定、難易度の感触）。⚠ 著者は自作の模擬試験を販売しており**利益相反がある** |
+| `S-04` | alphajinsei「Claude certification 全冠 #ClaudeCode」<br>[https://qiita.com/alphajinsei/items/b8e54e2c6a860df8808f](https://qiita.com/alphajinsei/items/b8e54e2c6a860df8808f) | 2026-12-11 | **Associate を含む4試験の受験体験**（スコア、難易度序列、他試験との出題範囲の違い） |
+| `S-05` | サーバーワークスエンジニアブログ「Claude認定資格が4種類に拡大 — Associate/Developer/Architect Foundations/Architect Professional を試験ガイドから比較する」（2026-07-09）<br>[https://blog.serverworks.co.jp/anthropic-claude-certification-overview-2026-07-09](https://blog.serverworks.co.jp/anthropic-claude-certification-overview-2026-07-09) | 2026-12-11 | 4試験の比較。**一次情報の再掲部分（配点・価格・階層加算）の照合に使用** |
+| `S-06` | 佐藤賢治「Anthropic公式資格「CCAO-F」の勉強を始めた話 ― Claudeと一緒に合格ロードマップを作った」（note・2026-07-13）<br>[https://note.com/horizon_it00/n/n1f377d65406d](https://note.com/horizon_it00/n/n1f377d65406d) | 2026-12-11 | **未合格者による学習計画の記録**（合格体験記ではない点に注意）。日本語話者にとっての英語の壁 |
 
 ### S-01 からの引用（二次）
 
 - *事実主張*：Git および CI/CD パイプラインのコマンドが、練習問題から想像するより高頻度で出題された
 - *事実主張*：スコア返却は「公式には5日以上」だが、筆者の場合はより早く返ってきた
 - *意見*：「模擬試験と本番の最大の差は難易度ではなく**言い回し**だった」。修飾語が長文中に埋め込まれるため、選択肢を選ぶ前に修飾語を特定すること
+- **2026-12-11 の確認**：記事が Pearson 移行後の内容に更新され、「公式の模擬試験は廃止」「結果は終了時に画面で分かる」と書かれている。上の返却日数と次の目安は、移行前の体験
 - *意見*：練習試験で 900/1000 を安定して超えるまで本番を予約しないほうがよい
 - *意見*：読むだけでなく、実際に動かして壊す演習のほうが定着する
 
@@ -298,8 +307,8 @@
 
 ### S-04 からの引用（二次・Associate）
 
-- *事実主張*：CCAO-F のスコアは **901**。4試験のなかで**最高点**だった（2026-08-11 受験）
-- *事実主張*：模擬試験を使わずに受験した
+- *事実主張*：CCAO-F のスコアは **901**（2026-08-11 受験）。4試験の最高点は CCDV-F の 911 で、旧記述「CCAO-F が最高点」は誤り
+- *事実主張*：CCAO-F だけは模擬試験を使わずに受験した（ほかの3試験は市販の問題集を使用）
 - *事実主張*：「他の資格は claude code、messages api 等が主題でしたが、**この資格だけ claude.ai が出題範囲に入っている**」
 - *意見*：体感難易度は `CCDV-F < CCAR-F, CCAO-F < CCAR-P`（CCAO-F は易しい側）
 - *意見*：「**判断に迷う問題が多かったです**」。設問がコンサルタント／セラー寄りの語彙で書かれている
@@ -307,7 +316,7 @@
 ### S-05 からの引用（二次・Associate）
 
 - *意見*：Associate の重心は「プロンプトを書く技術そのものより、**Claude の出力をどう評価し、業務にどう組み込むか**にある」
-- **一次情報との照合結果**：配点（D2 21% / D4 16% / D6 15% / D1 14%）、価格 $99、60問・120分、合格 720、CPN 階層要件への加算対象外 — **いずれも `P-EXAM-01` / `P-EXAM-05` と一致**。二次情報だが一次情報の再掲として矛盾がないことを確認済み
+- **一次情報との照合結果**：配点・60問は**旧版 v1.0 のもの**で、現行の v1.1 とは一致しない。価格 $99、120分、合格 720、階層の要件に加算されない点は現行とも一致（2026-12-11 照合）
 
 ### S-06 からの引用（二次・Associate）
 
@@ -321,7 +330,8 @@
 | 二次情報の主張 | 出典 | 一次情報 | 判定 |
 |---|---|---|---|
 | 「Certification expires **six months** after passing（認定は6ヶ月で失効）」 | `S-02` | **12ヶ月**（`P-EXAM-01` §14 / `P-EXAM-02` / `P-EXAM-06`） | **誤り。**教材では 12ヶ月を採用し、この誤情報が流通していること自体を注意喚起する |
-| 「partial grading for some questions（一部の設問で部分点がある）」 | サードパーティ対策サイト `claudecertifiedarchitects.com`（2026-08-26 に発信元を特定。**S 番号は付与しない**＝教材で引用しない情報源） | Architect：「Multiple choice; one correct answer and three incorrect options」（`P-EXAM-02`）／Associate：「each item states how many responses to select」（`P-EXAM-01`） | **裏付けなし。**Associate の複数回答形式を部分点と誤認した可能性。教材には採らない |
+| 「不合格なら**6か月間**再受験できない」 | `S-02` | 1回目の不合格のあと**14日**（`P-EXAM-02`／`P-EXAM-06`） | **誤り。**2026-12-11 の再確認で追加 |
+| 「partial grading for some questions（一部の設問で部分点がある）」 | サードパーティ対策サイト `claudecertifiedarchitects.com`（2026-08-26 に発信元を特定。**S 番号は付与しない**＝教材で引用しない情報源） | Architect：v1.2 は業務の場面に基づく選択式とだけ書く（`P-EXAM-02`）／Associate：「each item states how many responses to select」（`P-EXAM-01`） | **裏付けなし。**Associate の複数回答形式を部分点と誤認した可能性。教材には採らない |
 | Architect でドメイン別正答率が返却される | `S-02` | v1.2 の試験ガイドも、ドメイン別正答率を返すと書く（`P-EXAM-02`） | **現行の一次情報と一致** |
 
 ---
@@ -341,5 +351,5 @@
 
 - Anthropic の製品仕様は変化が速い。**`P-DOC` 系は3ヶ月ごとに再確認**する
 - 試験ガイドが改版されたら、**§4 の差分照合を再実行**する
-- **2026-12-11 に再確認していない出典**（取得日が 2026-08-26 のままのもの）：`P-DOC-02`〜`06`、`11`、`13`、`14`、`17`、`20`〜`22`、二次情報。次回はここから始める
+- **2026-12-11 に、`P-DOC` と `S` の全件を再確認した**（旧版の試験ガイド `P-EXAM-07`・`08` を除く）。`P-DOC-02`・`05`・`11`・`13`・`14`・`15` は長いため、`S` は引用した箇所を中心に、教材で使う部分だけを読んだ
 - 教材 HTML には出典 ID と取得日を埋め込み、再検証時にどのページを直すべきかを追跡可能にする
