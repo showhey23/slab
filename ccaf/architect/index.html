@@ -31,33 +31,33 @@
     <a class="c qz" href="quiz.html">
       <div class="ic">📝</div><div class="sub">Test yourself</div>
       <h2>Practice Quiz</h2>
-      <p>想定問題30＋シナリオ問題集90。範囲・問題数・モード（学習／試験）を選んで挑戦。即時採点・解説・結果レビュー付き。</p>
+      <p>想定問題35＋シナリオ問題集90。範囲・問題数・モード（学習／試験）を選んで挑戦。即時採点・解説・結果レビュー付き。</p>
       <div class="go">クイズを始める →</div>
     </a>
   </div>
   <div class="meta">
     <span class="chip"><b>試験コード</b>：CCAR-F</span>
-    <span class="chip"><b>本番</b>：多肢選択60問 / 120分 / 監督付き</span>
-    <span class="chip"><b>形式</b>：1正解＋3誤答の4択のみ</span>
+    <span class="chip"><b>本番</b>：60問 / 120分 / 監督付き</span>
+    <span class="chip"><b>形式</b>：業務の場面を示す選択式</span>
     <span class="chip"><b>出題構造</b>：6シナリオ中<b>4本</b>をランダム提示</span>
     <span class="chip"><b>合格</b>：720 / 1000（スケールド）</span>
     <span class="chip"><b>配点</b>：D1 27 / D3 20 / D4 20 / D2 18 / D5 15（%）</span>
     <span class="chip"><b>受験料</b>：$125 USD</span>
-    <span class="chip"><b>有効期限</b>：12ヶ月</span>
-    <span class="chip"><b>結果通知</b>：合否のみ</span>
+    <span class="chip"><b>有効期限</b>：12か月</span>
+    <span class="chip"><b>結果通知</b>：合否＋スコア＋ドメイン別正答率</span>
     <span class="chip">問題・選択肢は<b>日英併記</b></span>
   </div>
 
   <div style="display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--rose);border-radius:12px;padding:16px 18px;margin-top:26px">
     <div style="flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--rose-d);border:1px solid rgba(222,102,120,.4);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--rose)">!</div>
-    <p style="margin:0;font-size:13.5px;color:var(--ink2)"><b style="color:var(--ink)">受験にはパートナー資格が必要です。</b>Anthropic Partner Academy の FAQ によれば、認定試験は「Claude Partner Network 加盟組織に所属する人」に提供され、登録には<b style="color:var(--ink)">認識された企業ドメインのパートナーメールアドレス</b>が要ります（個人メールでは登録できません）。18歳以上、政府発行 ID による本人確認あり。提供言語は<b style="color:var(--ink)">英語のみ</b>で、監督付き試験中のブラウザ翻訳ツールの使用は禁止されています。</p>
+    <p style="margin:0;font-size:13.5px;color:var(--ink2)"><b style="color:var(--ink)">受験にはパートナー資格が必要です。</b>Anthropic Partner Academy の FAQ によれば、認定試験は「Claude Partner Network 加盟組織に所属する人」に提供され、登録には<b style="color:var(--ink)">認識された企業ドメインのパートナーメールアドレス</b>が要ります（個人メールでは登録できません）。18歳以上、政府発行 ID による本人確認あり。<b style="color:var(--ink)">日本語・英語</b>で受験できます（予約時に選びます）。</p>
   </div>
 
   <div style="display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--sky);border-radius:12px;padding:16px 18px;margin-top:14px">
     <div style="flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--sky-d);border:1px solid rgba(95,183,192,.4);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--sky)">i</div>
-    <p style="margin:0;font-size:13.5px;color:var(--ink2)"><b style="color:var(--ink)">試験ガイド Version 0.2（2026-06-30 更新）に対応済み。</b>旧版（Version 0.1）との機械照合の結果、<b style="color:var(--ink)">出題範囲に変更はありません</b>（5ドメイン・26タスクステートメントが完全一致）。v0.2 で新たに加わったのは受験ロジスティクスの表のみで、その内容は上のチップに反映しています。差分の詳細は <code style="font-family:var(--mono);font-size:12px">ccaf/SOURCES.md</code> の §4 を参照してください。</p>
+    <p style="margin:0;font-size:13.5px;color:var(--ink2)"><b style="color:var(--ink)">試験ガイド Version 1.2（2026年12月）に対応しました。</b>ドメイン・配点・6シナリオの構成は変わっていません。増えたのは、<b style="color:var(--ink)">指示・permission rules・hooks の選び分け</b>（3.1）、<b style="color:var(--ink)">CI の回数・費用の上限と REVIEW.md</b>（3.6）、<b style="color:var(--ink)">スライディングウィンドウとツール定義の消費量</b>（5.1）です。差分の詳細は <code style="font-family:var(--mono);font-size:12px">ccaf/SOURCES.md</code> の §4 にあります。</p>
   </div>
 
-  <div class="foot">本サイトは Anthropic 公式試験ガイド（Claude Certified Architect – Foundations Exam Guide, Version 0.2 / 2026-06-30）と公開技術ドキュメントを基に独自に再構成した教材で、Anthropic による承認・提携を受けたものではありません。出典の一覧、および試験ガイドと現行ドキュメントの差分は <code style="font-family:var(--mono);font-size:12px">ccaf/SOURCES.md</code> に記載しています。Textbook の<b>「利用手順」タブ内「CCAR-F 試験の概要」</b>に、出典への直接リンクを置いています。<br>主な出典：<a href="https://www.pearsonvue.com/us/en/anthropic.html" target="_blank" rel="noopener noreferrer" title="Claude Certification Program by Anthropic — Pearson VUE">Pearson VUE</a>／<a href="https://anthropic-partners.skilljar.com/page/faq-certifications" target="_blank" rel="noopener noreferrer" title="FAQ – Certifications — Anthropic Partner Academy">Partner Academy FAQ</a>／<a href="https://code.claude.com/docs/en/mcp" target="_blank" rel="noopener noreferrer" title="Connect Claude Code to tools via MCP — Claude Code Docs">MCP</a>／<a href="https://code.claude.com/docs/en/agent-sdk/subagents" target="_blank" rel="noopener noreferrer" title="Subagents in the SDK — Claude Code Docs">Agent SDK サブエージェント</a>／<a href="https://platform.claude.com/docs/en/build-with-claude/batch-processing" target="_blank" rel="noopener noreferrer" title="Batch processing — Claude Platform Docs">バッチ処理</a>。<br>最新の API 仕様・フラグ名・数値・受験要項は必ず公式ドキュメントで最終確認してください。出典最終確認日：2026-08-26</div>
+  <div class="foot">本サイトは Anthropic 公式試験ガイド（Claude Certified Architect – Foundations Exam Guide, Version 1.2 / 2026年12月）と公開技術ドキュメントを基に独自に再構成した教材で、Anthropic による承認・提携を受けたものではありません。出典の一覧、および試験ガイドと現行ドキュメントの差分は <code style="font-family:var(--mono);font-size:12px">ccaf/SOURCES.md</code> に記載しています。Textbook の<b>「利用手順」タブ内「CCAR-F 試験の概要」</b>に、出典への直接リンクを置いています。<br>主な出典：<a href="https://www.pearsonvue.com/us/en/anthropic.html" target="_blank" rel="noopener noreferrer" title="Claude Certification Program by Anthropic — Pearson VUE">Pearson VUE</a>／<a href="https://anthropic-partners.skilljar.com/page/faq-certifications" target="_blank" rel="noopener noreferrer" title="FAQ – Certifications — Anthropic Partner Academy">Partner Academy FAQ</a>／<a href="https://code.claude.com/docs/en/mcp" target="_blank" rel="noopener noreferrer" title="Connect Claude Code to tools via MCP — Claude Code Docs">MCP</a>／<a href="https://code.claude.com/docs/en/agent-sdk/subagents" target="_blank" rel="noopener noreferrer" title="Subagents in the SDK — Claude Code Docs">Agent SDK サブエージェント</a>／<a href="https://platform.claude.com/docs/en/build-with-claude/batch-processing" target="_blank" rel="noopener noreferrer" title="Batch processing — Claude Platform Docs">バッチ処理</a>。<br>最新の API 仕様・フラグ名・数値・受験要項は必ず公式ドキュメントで最終確認してください。出典最終確認日：2026-12-11</div>
 </div>
 </body></html>

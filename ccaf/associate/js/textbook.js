@@ -44,7 +44,7 @@ document.addEventListener('click',function(e){
   window.addEventListener('resize',onScroll);
   var start=1;try{start=+localStorage.getItem('ccafa-domain')||1;}catch(e){}
   var hm=(location.hash||'').match(/^#d(\d+)-/);if(hm)start=+hm[1];
-  if(start<1||start>12)start=1;
+  if(!(start>=1&&start<=domains.length))start=1;
   activate(start,true);
 })();
 

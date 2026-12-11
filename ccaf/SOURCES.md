@@ -3,7 +3,7 @@
 このファイルは `ccaf/` 配下の教材が依拠する情報源の管理台帳である。
 **教材中のすべての事実記述は、ここに登録された出典 ID を持たなければならない。**
 
-最終更新：2026-08-26
+最終更新：2026-12-11
 
 ---
 
@@ -30,40 +30,42 @@
 
 | ID | 出典 | 版・日付 | 取得日 | 主に何を確定したか |
 |---|---|---|---|---|
-| `P-EXAM-01` | Claude Certified Associate – Foundations Exam Guide（PDF・全11ページ）<br>`C:\Users\showh\OneDrive\ドキュメント\Downloads\Claude_Certified_Associate_-_Foundations_-_Exam_Guide.pdf` | Version 1.0 / Effective July 2026 | 2026-08-26 | Associate の全ドメイン・配点・出題形式・採点・ポリシー・公式サンプル問題3問 |
-| `P-EXAM-02` | Claude Certified Architect – Foundations Exam Guide（PDF・全37ページ）<br>`C:\Users\showh\OneDrive\ドキュメント\Downloads\Claude_Certified_Architect_-_Foundations_-_Exam_Guide.pdf` | Version 0.2 / Last Updated June 30 2026 | 2026-08-26 | Architect の全5ドメイン・26タスクステートメント・6シナリオ・公式サンプル問題12問・演習4本・In/Out of Scope |
-| `P-EXAM-03` | 同上（旧版）<br>`instructor_..._Claude+Certified+Architect+–+Foundations+Certification+Exam+Guide.pdf` | Version 0.1 / Feb 10 2025 | 2026-08-26 | **差分照合用。**v0.1→v0.2 で出題範囲の変更がないことの確認に使用 |
-| `P-EXAM-04` | Claude Certification Program by Anthropic — Pearson VUE<br>[https://www.pearsonvue.com/us/en/anthropic.html](https://www.pearsonvue.com/us/en/anthropic.html) | — | 2026-08-26 | 4試験の**正式な試験コード**、再受験待機期間、テストセンターの変更期限 |
-| `P-EXAM-05` | Earn your Claude certification — Anthropic Partner Academy<br>[https://anthropic-partners.skilljar.com/page/partner-certifications](https://anthropic-partners.skilljar.com/page/partner-certifications) | — | 2026-08-26 | 4試験の対象ロール・価格・Associate はパートナー階層要件に算入されない旨 |
-| `P-EXAM-06` | FAQ – Certifications — Anthropic Partner Academy<br>[https://anthropic-partners.skilljar.com/page/faq-certifications](https://anthropic-partners.skilljar.com/page/faq-certifications) | — | 2026-08-26 | **受験資格（パートナー限定）**、年齢要件、更新プロセス、階層別割引、提供言語 |
+| `P-EXAM-01` | Claude Certified Associate – Foundations Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | **Version 1.1 / 2026-12-07 発効** | 2026-12-11 | Associate の6ドメイン・19目標・出題形式・採点・規則・公式サンプル問題3問 |
+| `P-EXAM-02` | Claude Certified Architect – Foundations Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) | **Version 1.2 / 2026年12月** | 2026-12-11 | Architect の5ドメイン・26タスクステートメント・6シナリオ・公式サンプル問題・In/Out of Scope |
+| `P-EXAM-07` | 【旧版】Associate Exam Guide | Version 1.0 / July 2026 | 2026-08-26 | 教材に残した旧版のサンプル問題3問と、その解説の根拠 |
+| `P-EXAM-08` | 【旧版】Architect Exam Guide | Version 0.2 / June 30 2026 | 2026-08-26 | 差分の照合用 |
+| `P-EXAM-09` | Claude Certified Developer – Foundations Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | Version 1.1 | 2026-12-11 | 入口ページの案内（問題数・配点） |
+| `P-EXAM-10` | Claude Certified Developer – Professional Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf) | Version 1.0（2026-11 新設） | 2026-12-11 | 同上 |
+| `P-EXAM-11` | Claude Certified Architect – Professional Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf) | Version 1.1 | 2026-12-11 | 同上 |
+| `P-EXAM-12` | Who can take a Claude certification exam — Anthropic Partner Academy<br>[https://anthropic-partners.skilljar.com/page/certification-eligibility](https://anthropic-partners.skilljar.com/page/certification-eligibility) | — | 2026-12-11 | 受験資格 |
+| `P-EXAM-04` | Claude Certification Program by Anthropic — Pearson VUE<br>[https://www.pearsonvue.com/us/en/anthropic.html](https://www.pearsonvue.com/us/en/anthropic.html) | — | 2026-12-11 | 4試験の**正式な試験コード**、再受験待機期間、テストセンターの変更期限 |
+| `P-EXAM-05` | Earn your Claude certification — Anthropic Partner Academy<br>[https://anthropic-partners.skilljar.com/page/partner-certifications](https://anthropic-partners.skilljar.com/page/partner-certifications) | — | 2026-12-11 | 4試験の対象ロール・価格・Associate はパートナー階層要件に算入されない旨 |
+| `P-EXAM-06` | FAQ – Certifications — Anthropic Partner Academy<br>[https://anthropic-partners.skilljar.com/page/faq-certifications](https://anthropic-partners.skilljar.com/page/faq-certifications) | — | 2026-12-11 | **受験資格（パートナー限定）**、年齢要件、更新プロセス、階層別割引、提供言語 |
 
 ### P-EXAM から確定した事実
 
-**4試験の構成**（`P-EXAM-04`／`P-EXAM-05`）
+**5試験の構成**（`P-EXAM-05`、各試験ガイド）
 
-| 試験 | コード | 価格 | 備考 |
-|---|---|---|---|
-| Claude Certified Associate – Foundations | `CCAO-F` | $99 | パートナー階層要件に**算入されない** |
-| Claude Certified Developer – Foundations | `CCDV-F` | $125 | |
-| Claude Certified Architect – Foundations | `CCAR-F` | $125 | Architect 試験ガイド PDF にコード記載なし。コードは Pearson VUE 側で確認 |
-| Claude Certified Architect – Professional | `CCAR-P` | $175 | |
+| 試験 | コード | 価格 | 問題数 | 試験ガイド |
+|---|---|---|---|---|
+| Claude Certified Associate – Foundations | `CCAO-F` | $99 | 70（採点60） | v1.1。パートナー階層要件に**算入されない** |
+| Claude Certified Developer – Foundations | `CCDV-F` | $125 | 70 | v1.1 |
+| Claude Certified Developer – Professional | `CCDV-P` | $175 | 70 | v1.0（2026-11 新設） |
+| Claude Certified Architect – Foundations | `CCAR-F` | $125 | 60 | v1.2 |
+| Claude Certified Architect – Professional | `CCAR-P` | $175 | 70 | v1.1 |
 
-**全試験共通**（`P-EXAM-05`／`P-EXAM-06`）
-- 60問 / 120分 / スケールドスコア 100–1,000 / 合格 720
-- 有効期限 12ヶ月、期限内更新は無料・非監督のアセスメント（Partner Academy）
-- 失効した場合は全額支払って本試験を再受験
-- 再受験待機：1回目失敗後14日 / 2回目後30日 / 3回目後90日、ローリング12ヶ月で最大4回
-- 提供言語は**英語のみ**。監督付き試験中のブラウザ翻訳ツール使用は禁止
+**全試験共通**（`P-EXAM-05`／`P-EXAM-06`、2026-12-11 確認）
+- 120分 / スケールドスコア 100–1,000 / 合格 720 / 有効期限 12か月 / 前提資格なし
+- 結果は合否＋スケールドスコア＋**ドメイン別正答率**
+- 期限内の更新は無料・非監督のアセスメント。内容が大きく変わったときは本試験の再受験を求められうる
+- 再受験の待機：14日 / 30日 / 90日、ローリング12か月で4回
+- 言語は**英語・日本語**（予約時に選ぶ。氏名はローマ字で登録）
+- 変更・取り消し：OnVUE は1時間前、テストセンターは48時間前まで
+- 2026-11-12 から、Partner Academy の SSO で Pearson に入り、Pearson で支払う
+- 割引：Registered・Certified は定価、Select・Preferred・Global Premier は50%引き、Global Premier は 2026-12-31 まで全額引き
+- 公式の模擬試験は提供されていない
 
-**受験資格（重要）**（`P-EXAM-06`）
-> "Certification is available to people at Claude Partner Network organizations."
-- 登録には**認識された企業ドメインのパートナーメールアドレス**が必要。個人メールでは登録できない
-- 18歳以上、政府発行 ID による本人確認
-- 配慮申請（accommodations）は Pearson 経由、**10日以上前**に申請すること
-
-**階層別割引**（`P-EXAM-06`）
-- Registered：定価 / Select・Preferred・Global Premier：50%オフ（自動適用）
-- Global Premier：2026-08-31 まで 100% 割引
+**受験資格**（`P-EXAM-06`／`P-EXAM-12`）：Claude Partner Network の加盟組織に所属し、会社のメールアドレスで登録する。18歳以上
 
 ---
 
@@ -75,21 +77,33 @@
 
 | ID | 出典 | 取得日 | 確定した事実 |
 |---|---|---|---|
-| `P-DOC-01` | Models overview<br>[https://platform.claude.com/docs/en/about-claude/models/overview](https://platform.claude.com/docs/en/about-claude/models/overview) | 2026-08-26 | 現行ラインナップ、コンテキスト長、レイテンシ序列、モデルID |
+| `P-DOC-01` | Models overview<br>[https://platform.claude.com/docs/en/models/overview](https://platform.claude.com/docs/en/models/overview) | 2026-12-11 | 現行ラインナップ、コンテキスト長、レイテンシ序列、モデルID |
 | `P-DOC-02` | Pricing<br>[https://platform.claude.com/docs/en/about-claude/pricing](https://platform.claude.com/docs/en/about-claude/pricing) | 2026-08-26 | 単価、バッチ50%割引、プロンプトキャッシュ倍率 |
 | `P-DOC-03` | Batch processing<br>[https://platform.claude.com/docs/en/build-with-claude/batch-processing](https://platform.claude.com/docs/en/build-with-claude/batch-processing) | 2026-08-26 | バッチAPIの制限・期限・`custom_id`・結果順序 |
 | `P-DOC-04` | Tool use with Claude<br>[https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) | 2026-08-26 | `tool_use` / `tool_result` の往復、`tool_choice`、クライアント/サーバーツールの区別 |
 | `P-DOC-05` | Prompting best practices<br>[https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) | 2026-08-26 | プロンプト技法の公式リファレンス（明確・文脈・例示・XML構造・ロール・思考・エージェント系） |
 | `P-DOC-06` | Prompt engineering overview<br>[https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | 2026-08-26 | プロンプトエンジニアリング着手前の前提（成功基準の定義・評価の用意） |
 
-**モデルラインナップ**（`P-DOC-01`／`P-DOC-02`、2026-08-26 時点）
+**モデルラインナップ**（`P-DOC-01`、2026-12-11 時点）
 
 | モデル | Claude API ID | コンテキスト | 最大出力 | 入力 $/MTok | 出力 $/MTok | 相対レイテンシ |
 |---|---|---|---|---|---|---|
-| Claude Fable 5 | `claude-fable-5` | 1M | 128K | $10 | $50 | Slower |
-| Claude Opus 5 | `claude-opus-5` | 1M | 128K | $5 | $25 | Moderate |
-| Claude Sonnet 5 | `claude-sonnet-5` | 1M | 128K | $2 | $10 | Fast |
-| Claude Haiku 4.5 | `claude-haiku-4-5` | 200K | 64K | $1 | $5 | Fastest |
+| Claude Fable 5.2 | `claude-fable-5-2` | 1M | 128K | $8 | $40 | Moderate |
+| Claude Opus 5.5 | `claude-opus-5-5` | 1M | 128K | $4 | $20 | Moderate |
+| Claude Sonnet 5.5 | `claude-sonnet-5-5` | 1M | 128K | $2 | $10 | Fast |
+| Claude Haiku 5.5 | `claude-haiku-5-5` | 1M | 128K | $0.10〜 | $0.50〜 | Fastest |
+
+教材には価格とコンテキスト長を載せない（試験ガイド v1.1 が、数値の暗記を問わないと明記したため）。
+
+| ID | 追加した出典（2026-12-11 取得） | 確定した事実 |
+|---|---|---|
+| `P-DOC-07` | [Context windows — Claude Platform Docs](https://platform.claude.com/docs/en/build-with-claude/context-windows) | ツール定義もコンテキストウィンドウを使う。長くなるほど精度が落ちる |
+| `P-DOC-18` | [Customize Code Review — Claude Code Docs](https://code.claude.com/docs/en/code-review-customize) | REVIEW.md はコードレビューだけの指示。CLAUDE.md は全作業の前提 |
+| `P-DOC-37` | [Use skills in Claude — Claude Help Center](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | Skills は全プランで使え、コード実行が要る。共有は Team / Enterprise |
+| `P-DOC-38` | [Use incognito chats — Claude Help Center](https://support.claude.com/en/articles/12260368-use-incognito-chats) | シークレットチャットは履歴・メモリに残らない。既定30日保持。Project では使えない |
+| `P-DOC-39` | [Change the model, effort, and thinking settings — Claude Help Center](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) | effort の5段階、thinking が常に有効なモデル |
+
+`P-DOC-15` は Hooks guide（https://code.claude.com/docs/en/hooks-guide）も参照した。
 
 公式のコスト最適化指針（`P-DOC-02`）:
 > "Choose Haiku for simple tasks, Sonnet for most production workloads, and Opus for the most complex reasoning"
@@ -105,13 +119,13 @@
 
 | ID | 出典 | 取得日 | 確定した事実 |
 |---|---|---|---|
-| `P-DOC-10` | How Claude remembers your project（memory）<br>[https://code.claude.com/docs/en/memory](https://code.claude.com/docs/en/memory) | 2026-08-26 | CLAUDE.md 階層・`@import`・`.claude/rules/` の `paths` フロントマター・`/memory` |
+| `P-DOC-10` | How Claude remembers your project（memory）<br>[https://code.claude.com/docs/en/memory](https://code.claude.com/docs/en/memory) | 2026-12-11 | CLAUDE.md 階層・`@import`・`.claude/rules/` の `paths` フロントマター・`/memory` |
 | `P-DOC-11` | Extend Claude with skills<br>[https://code.claude.com/docs/en/skills](https://code.claude.com/docs/en/skills) | 2026-08-26 | SKILL.md フロントマター全項目、`context: fork`、スキルの配置場所と優先順位 |
-| `P-DOC-12` | CLI reference<br>[https://code.claude.com/docs/en/cli-reference](https://code.claude.com/docs/en/cli-reference) | 2026-08-26 | `-p/--print`、`--output-format`、`--json-schema`、`--resume`、`--fork-session` 等 |
+| `P-DOC-12` | CLI reference<br>[https://code.claude.com/docs/en/cli-reference](https://code.claude.com/docs/en/cli-reference) | 2026-12-11 | `-p/--print`、`--output-format`、`--json-schema`、`--resume`、`--fork-session` 等 |
 | `P-DOC-13` | Connect Claude Code to tools via MCP<br>[https://code.claude.com/docs/en/mcp](https://code.claude.com/docs/en/mcp) | 2026-08-26 | MCP スコープ3種と保存先、環境変数展開、ツール名前空間 |
 | `P-DOC-14` | Create custom subagents<br>[https://code.claude.com/docs/en/sub-agents](https://code.claude.com/docs/en/sub-agents) | 2026-08-26 | サブエージェント定義の配置と優先順位、継承するもの/しないもの、Explore サブエージェント |
 | `P-DOC-15` | Hooks reference<br>[https://code.claude.com/docs/en/hooks](https://code.claude.com/docs/en/hooks) | 2026-08-26 | 全フックイベント名、ブロック・改変が可能なイベントと方法 |
-| `P-DOC-16` | Configure permissions<br>[https://code.claude.com/docs/en/permissions](https://code.claude.com/docs/en/permissions) | 2026-08-26 | パーミッションモード一覧、plan モードの挙動 |
+| `P-DOC-16` | Configure permissions<br>[https://code.claude.com/docs/en/permissions](https://code.claude.com/docs/en/permissions) | 2026-12-11 | パーミッションモード一覧、plan モードの挙動 |
 | `P-DOC-17` | Explore the context window<br>[https://code.claude.com/docs/en/context-window](https://code.claude.com/docs/en/context-window) | 2026-08-26 | セッション開始時に何がコンテキストへ載るか、`/compact` |
 
 **CLAUDE.md 階層**（`P-DOC-10`、広い順＝読み込み順）
@@ -169,34 +183,36 @@
 
 | ID | 出典 | 取得日 | 確定した事実 |
 |---|---|---|---|
-| `P-DOC-30` | What are Projects?<br>[https://support.claude.com/en/articles/9517075-what-are-projects](https://support.claude.com/en/articles/9517075-what-are-projects) | 2026-08-26 | Projects の定義、ナレッジベース、カスタム指示、プラン別制限、共有 |
-| `P-DOC-31` | What are artifacts and how do I use them?<br>[https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them) | 2026-08-26 | Artifacts の生成条件、対象コンテンツ種別、公開・共有、プラン要件 |
-| `P-DOC-32` | Use connectors to extend Claude's capabilities<br>[https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) | 2026-08-26 | コネクタの権限継承、プラン別可用性、組織管理者による制御 |
-| `P-DOC-33` | Use Google Workspace connectors<br>[https://support.claude.com/en/articles/10166901-use-google-workspace-connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors) | 2026-08-26 | Gmail / Drive / Calendar 連携、コネクタデータをモデル学習に使わない旨 |
-| `P-DOC-34` | Use Claude's chat search and memory<br>[https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) | 2026-08-26 | メモリはトピック単位で保存、プロジェクトごとに独立したメモリ空間、設定でのオン/オフ |
-| `P-DOC-35` | Use research on Claude<br>[https://support.claude.com/en/articles/11088861-use-research-on-claude](https://support.claude.com/en/articles/11088861-use-research-on-claude) | 2026-08-26 | Research の適用範囲と所要時間、有料プラン限定 |
-| `P-DOC-36` | When should I use web search, extended thinking, and research?<br>[https://support.claude.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research](https://support.claude.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research) | 2026-08-26 | 3機能の使い分け基準（ツール呼び出し回数・所要時間・タスク性質） |
+| `P-DOC-30` | What are Projects?<br>[https://support.claude.com/en/articles/9517075-what-are-projects](https://support.claude.com/en/articles/9517075-what-are-projects) | 2026-12-11 | Projects の定義、ナレッジベース、カスタム指示、プラン別制限、共有 |
+| `P-DOC-31` | What are artifacts and how do I use them?<br>[https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) | 2026-12-11 | Artifacts の生成条件、対象コンテンツ種別、公開・共有、プラン要件 |
+| `P-DOC-32` | Use connectors to extend Claude's capabilities<br>[https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) | 2026-12-11 | コネクタの権限継承、プラン別可用性、組織管理者による制御 |
+| `P-DOC-33` | Use Google Workspace connectors<br>[https://support.claude.com/en/articles/10166901-use-google-workspace-connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors) | 2026-12-11 | Gmail / Drive / Calendar 連携、コネクタデータをモデル学習に使わない旨 |
+| `P-DOC-34` | Use Claude's chat search and memory<br>[https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) | 2026-12-11 | メモリはトピック単位で保存、プロジェクトごとに独立したメモリ空間、設定でのオン/オフ |
+| `P-DOC-35` | Use research on Claude<br>[https://support.claude.com/en/articles/11088861-use-research-on-claude](https://support.claude.com/en/articles/11088861-use-research-on-claude) | 2026-12-11 | Research の適用範囲と所要時間、有料プラン限定 |
+| `P-DOC-36` | When should I use web search, extended thinking, and research?<br>[https://support.claude.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research](https://support.claude.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research) | 2026-12-11 | 3機能の使い分け基準（ツール呼び出し回数・所要時間・タスク性質） |
 
 **主要な確定事実**
 
 - **Projects**（`P-DOC-30`）：独立したチャット履歴とナレッジベースを持つワークスペース。カスタム指示を設定可能。**無料プランは最大5プロジェクト**。有料プランは RAG により容量が最大10倍。共有は **Team / Enterprise 限定**（閲覧のみ／編集可）
-- **Artifacts**（`P-DOC-31`）：「significant and self-contained, typically over 15 lines」の自己完結コンテンツで自動生成。対象＝ドキュメント（Markdown/テキスト）、コード、HTML、SVG、図表、React コンポーネント。サイドバーに残すには **Publish** が必要。設定で「Code execution and file creation」が有効である必要がある
+- **Artifacts**（`P-DOC-31`、2026-12-11 更新）：作ったものは Artifacts の一覧に自動で保存され、別の会話からも探せる（旧記述「サイドバーに残すには Publish が必要」は古い）。チャットでの作成・編集にはコード実行とファイル作成の設定が要る。全プランで利用できる
 - **コネクタ**（`P-DOC-32`）：**接続先サービスの権限をユーザーごとに継承する**。「If someone can't access a specific file, channel, or record in the source system, the connector can't reach it from Claude either.」Team/Enterprise のオーナーは組織全体でアクション制限が可能
-- **メモリ**（`P-DOC-34`）：会話終了後の要約ではなく**チャット中にトピック単位**で保存。**プロジェクトごとに独立したメモリ空間**を持つ。Settings > Memory で無効化可能。過去チャット検索は有料プラン限定
+- **メモリ**（`P-DOC-34`、2026-12-11 更新）：チャット中にトピック単位で保存。Project ごとにメモリがあり、**ほかの Project のメモリは使われない**。ただし Project の外のメモリとは行き来があり、切り離すには「Use account memory」を切る（旧記述「独立したメモリ空間」は不正確）。会話単位で切る・一時停止・リセットができる
 - **使い分け**（`P-DOC-36`）：Web search＝1–2ツール呼び出しの事実確認／Extended thinking＝Web データ不要の複雑な推論／Research＝5回以上のツール呼び出しを伴う1–3分の包括的調査（上位モードは最大45分）
 
 ### 3.5 ポリシー — Associate ドメイン6 向け
 
 | ID | 出典 | 取得日 | 確定した事実 |
 |---|---|---|---|
-| `P-DOC-40` | Anthropic Usage Policy<br>[https://www.anthropic.com/legal/aup](https://www.anthropic.com/legal/aup) | 2026-08-26 | 禁止用途カテゴリ、高リスク用途要件、AI 利用開示義務 |
+| `P-DOC-40` | Anthropic Usage Policy<br>[https://www.anthropic.com/legal/aup](https://www.anthropic.com/legal/aup) | 2026-12-11 | 禁止用途カテゴリ、高リスク用途要件、AI 利用開示義務 |
 
-**高リスク用途の2要件**（`P-DOC-40`）— Associate ドメイン6 の中核
-1. **Human-in-the-Loop**：「A qualified professional in that field must review the content or decision prior to dissemination or finalization」
-2. **開示**：「You must disclose to them that you are using AI to help produce your advice, decisions, or recommendations」
+**高リスク領域の要件**（`P-DOC-40`、2026-12-11 に現行の文面で確認）
+1. **適任者による確認**：修正する権限を持つ、その分野を評価できる人が、届ける前・決める前に実質的に確認する。法律で免許が要る業務では免許を持つ人
+2. **開示**：助言を受ける人・判断の対象になる人に、AI を使ったことを伝える（製品名・モデル名は不要）
+3. 物理的な動作を伴う場合は、人による停止と、出力に依存しない安全の上限
 
-対象領域：法解釈、医療判断、保険引受、金融適格性判断、雇用・住宅に関する判断、学術試験、ジャーナリズム的コンテンツ生成など。
-消費者向けチャットボットは**各チャットセッションの冒頭で**最低限 AI 利用を開示すること。
+対象：法務、医療、金融、与信、保険、住宅、雇用、教育と資格、医療へのアクセス、公的給付、法的地位。**以前の対象にあった「報道」は現行の一覧に無い。**
+一般の利用者向けチャットボットは、各チャットの冒頭**または製品の画面**で AI であることを示す。
+「結果を人間が生成したものとして提示する」という旧記述は、現行の文面では「人間とやりとりしていると誤認させること」の禁止である。
 
 ---
 
@@ -212,11 +228,27 @@
 | D-3 | バッチAPIとツール呼び出し | 「The batch API does not support multi-turn tool calling within a single request（リクエスト中にツールを実行して結果を返せない）」（`P-EXAM-02` TS 4.5） | 「Tool use, including all server tools」「Multi-turn conversations」はバッチ可能（`P-DOC-03`） | **矛盾ではない。**バッチ不可なのは*クライアント側*ツールの往復。サーバーツールは Anthropic 側で実行されるため可。この読み分けを明示 |
 | D-4 | バッチの処理時間 | 「up to 24-hour processing window, no guaranteed latency SLA」（`P-EXAM-02`） | 「most batches finishing in less than 1 hour」だが**24時間で期限切れ**（`P-DOC-03`） | 設計判断の根拠は「SLA がないこと」。試験ガイドの記述と整合 |
 | D-5 | MCP スコープの数 | プロジェクト（`.mcp.json`）と ユーザー（`~/.claude.json`）の**2つ**を提示（`P-EXAM-02` TS 2.4） | **Local / Project / User の3つ。**Local が既定（`P-DOC-13`） | 試験の設問は2択構造で問われる。3つ目（Local）の存在は補足 |
-| D-6 | スケジュール変更期限 | 「You may cancel or reschedule up to **24 hours** before your appointment」（`P-EXAM-01` §10） | Pearson VUE：テストセンター予約は「rescheduled or cancelled up to **48 hours** prior」（`P-EXAM-04`） | **実務上は48時間前を安全側として案内。**両方を併記 |
-| D-7 | 結果通知の粒度 | Associate：合否＋スケールドスコア＋**ドメイン別正答率**（`P-EXAM-01` §5・§9）／Architect：「Result reporting: Pass or fail」（`P-EXAM-02`） | — | 試験ごとに異なる。Architect でドメイン別内訳が出るという二次情報は §5 の S-02 参照 |
-| D-8 | モデル階層 | 「Differentiate between Claude model types (Haiku, Sonnet, Opus)」の3階層のみ（`P-EXAM-01` D3） | 現行は **Fable 5 / Opus 5 / Sonnet 5 / Haiku 4.5**（`P-DOC-01`） | 試験は Haiku/Sonnet/Opus の**役割分担の考え方**を問う。現行ラインナップは参考情報として別掲 |
+| D-6 | スケジュール変更期限 | OnVUE は1時間前、テストセンターは48時間前（`P-EXAM-01` §9） | 同じ（`P-EXAM-04`） | **解消。**旧版の「24時間前」は古い |
+| D-7 | 結果通知の粒度 | Associate・Architect とも、合否＋スコア＋ドメイン別正答率（`P-EXAM-01`／`P-EXAM-02` v1.2） | — | **解消。**S-02 の報告は現行の試験ガイドと一致する |
+| D-8 | モデル階層 | v1.1 は「モデルの階層と effort」とだけ述べ、名前を挙げない（`P-EXAM-01` D3） | Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5（`P-DOC-01`） | 仕事に合う階層を選ぶ考え方で教える |
 
-### Architect 試験ガイド v0.1 → v0.2 の差分（`P-EXAM-02` vs `P-EXAM-03`）
+### Associate 試験ガイド v1.0 → v1.1 の差分（`P-EXAM-07` vs `P-EXAM-01`、2026-12-11 照合）
+
+- 7ドメイン → **6ドメイン**（D1 15 / D2 20 / D3 15 / D4 18 / D5 15 / D6 17）。旧 D7 は D1「診断と反復」と D5「設定の劣化」に分かれた
+- 60問 → **70問**（採点60＋非採点10）
+- 増えた論点：effort、コード実行、Skills、メモリとシークレットチャット、Delegation の基準、引き渡せるワークフロー、設定の劣化、方針の不足と教育の不足の区別
+- 価格・コンテキスト長・レート制限などの数値の暗記は問わないと明記
+- 公式サンプル問題3問が差し替わった。**現行の3問は転載せず、論点だけを教材に反映した。**教材に残る「公式サンプル問題」は旧版 v1.0 のもの
+
+### Architect 試験ガイド v0.2 → v1.2 の差分（`P-EXAM-08` vs `P-EXAM-02`、2026-12-11 照合）
+
+- ドメイン・配点・6シナリオ・60問は変更なし
+- TS 3.1：permission rules と hooks（強制される設定）、指示との選び分け
+- TS 3.6：`--max-turns`、`--max-budget-usd`、`--system-prompt`、`--append-system-prompt`、`REVIEW.md`
+- TS 5.1：スライディングウィンドウ、ツール定義のコンテキスト消費
+- 出題形式の「1つの正答＋3つの誤答」の明記が消え、結果にドメイン別正答率が加わった
+
+### Architect 試験ガイド v0.1 → v0.2 の差分（`P-EXAM-08` vs 旧 v0.1）
 
 機械照合の結果、**出題範囲に変更なし**。
 - 5ドメイン・26タスクステートメント（1.1–1.7 / 2.1–2.5 / 3.1–3.6 / 4.1–4.6 / 5.1–5.6）が完全一致
@@ -290,7 +322,7 @@
 |---|---|---|---|
 | 「Certification expires **six months** after passing（認定は6ヶ月で失効）」 | `S-02` | **12ヶ月**（`P-EXAM-01` §14 / `P-EXAM-02` / `P-EXAM-06`） | **誤り。**教材では 12ヶ月を採用し、この誤情報が流通していること自体を注意喚起する |
 | 「partial grading for some questions（一部の設問で部分点がある）」 | サードパーティ対策サイト `claudecertifiedarchitects.com`（2026-08-26 に発信元を特定。**S 番号は付与しない**＝教材で引用しない情報源） | Architect：「Multiple choice; one correct answer and three incorrect options」（`P-EXAM-02`）／Associate：「each item states how many responses to select」（`P-EXAM-01`） | **裏付けなし。**Associate の複数回答形式を部分点と誤認した可能性。教材には採らない |
-| Architect でドメイン別正答率が返却される | `S-02` | Architect 試験ガイドは「Result reporting: Pass or fail」のみ（`P-EXAM-02`） | **一次情報と不一致。**運用が変わった可能性はあるが確認できないため、教材では「二次情報による報告」と明示 |
+| Architect でドメイン別正答率が返却される | `S-02` | v1.2 の試験ガイドも、ドメイン別正答率を返すと書く（`P-EXAM-02`） | **現行の一次情報と一致** |
 
 ---
 
@@ -308,5 +340,6 @@
 ## 7. 再検証のルール
 
 - Anthropic の製品仕様は変化が速い。**`P-DOC` 系は3ヶ月ごとに再確認**する
-- `P-EXAM-02`（Architect）は Version 0.2 のため、**改版時は §4 の差分照合を再実行**する
+- 試験ガイドが改版されたら、**§4 の差分照合を再実行**する
+- **2026-12-11 に再確認していない出典**（取得日が 2026-08-26 のままのもの）：`P-DOC-02`〜`06`、`11`、`13`、`14`、`17`、`20`〜`22`、二次情報。次回はここから始める
 - 教材 HTML には出典 ID と取得日を埋め込み、再検証時にどのページを直すべきかを追跡可能にする
