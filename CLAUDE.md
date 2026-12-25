@@ -23,11 +23,13 @@ GitHub Pages で公開するサイバーセキュリティ学習プラットフ�
 
 **公開 URL**: `https://showhey23.github.io/slab/`
 
-コンテンツは4系統：
+コンテンツは6系統：
 - **aaism** — AI Security Management 資格学習（AIガバナンス・リスク・セキュリティ、テキスト + 199問クイズ）
-- **ccaf** — CCA-F 資格学習（Claude Certified Architect – Foundations、テキスト + 120問クイズ）
+- **ccaf** — Claude 認定資格学習（`associate/` と `architect/` の2トラック、各テキスト + クイズ）
 - **cissp** — CISSP 資格学習（(ISC)² CBK 全8ドメイン、テキスト + 400問クイズ）
+- **pmp** — PMP 資格学習（PMI の ECO 2026、3ドメイン26タスク、テキスト + 180問クイズ）
 - **mitre** — MITRE ATT&CK 可視化学習（Enterprise v19、2D/2.5D/3D/586テクニック図解）
+- **cloud-security** — AWS・Azure セキュリティ設計図帳
 
 ---
 
@@ -52,17 +54,25 @@ slab/
 │   ├── js/   textbook.js · quiz.js
 │   └── data/ AAISM_Question_Bank.csv              （268KB、199問）
 │
-├── ccaf/                        # CCA-F 学習サイト
-│   ├── index.html / textbook.html / quiz.html
-│   ├── css/  index.css · textbook.css · quiz.css  （インラインから分離・:root 集約済み）
-│   └── js/   textbook.js · quiz.js                （インラインから分離。budoux は CDN）
+├── ccaf/                        # Claude 認定資格 学習サイト（2トラック）
+│   ├── index.html · css/hub.css #   2トラックの入口
+│   ├── SOURCES.md               #   出典台帳
+│   ├── associate/               #   index / textbook / quiz + css/ + js/
+│   └── architect/               #   index / textbook / quiz + css/ + js/（1階層深いので assets は ../../assets/）
 │
 ├── cissp/                       # CISSP 学習サイト
 │   ├── index.html / textbook.html / quiz.html
 │   ├── css/  index.css · textbook.css · quiz.css  （インラインから分離・:root 集約済み）
 │   └── js/   textbook.js · quiz.js                （インラインから分離・CDN なし）
 │
+├── pmp/                         # PMP 学習サイト
+│   ├── SOURCES.md               #   出典台帳（未確認の事項もここに記録）
+│   ├── index.html / textbook.html / quiz.html
+│   ├── css/  index.css · textbook.css · quiz.css
+│   └── js/   textbook.js · quiz.js · quiz-data.js （問題データを分離・CDN なし）
+│
 │── 学習用（Learning）──
+├── cloud-security/              # AWS・Azure セキュリティ設計図帳（index.html のみ）
 └── mitre/                       # MITRE ATT&CK 学習ノート
     ├── index.html               #   ランディング（← ポータル／2枚のカード）
     ├── viewer.html              #   統合ビューア（iframe 3画面制御）
@@ -103,7 +113,7 @@ slab/
 
 ## ナビゲーション
 
-- トップ `index.html` → 資格用（AAISM / CCA-F / CISSP）・学習用（MITRE）の各入口へ
+- トップ `index.html` → 資格用（AAISM / Claude 認定 / CISSP / PMP）・学習用（MITRE / cloud-security）の各入口へ
 - 各サイトのランディング上部「← 学習サイト ポータル」でトップへ戻る
 - 資格用サイト内：Textbook ⇄ Quiz ⇄ Home を相互リンク
 - 学習用（MITRE）：ランディング → 統合ビューア / 3D トポロジー
@@ -115,7 +125,7 @@ slab/
 
 1. 新規リポジトリを作成。
 2. このフォルダの**中身すべて**（`index.html`・`assets/`・`favicon/`・
-   `aaism/`・`ccaf/`・`cissp/`・`mitre/`・`.nojekyll`）をリポジトリ直下にコピーして push。
+   `aaism/`・`ccaf/`・`cissp/`・`pmp/`・`mitre/`・`cloud-security/`・`.nojekyll`）をリポジトリ直下にコピーして push。
 3. **Settings → Pages** で Source を `Deploy from a branch`、Branch を `main / (root)` に設定。
 4. 数十秒後 `https://<ユーザー名>.github.io/<リポジトリ名>/` で公開（入口は `index.html`）。
 
@@ -132,7 +142,7 @@ slab/
 `slab-workshop` から完成 HTML を受け取った後、公開前の最終ゲートとして実行する。
 
 **担当範囲：**
-- 全コース（aaism / ccaf / cissp / mitre）のトップページが正常に表示されるか
+- 全コース（aaism / ccaf / cissp / pmp / mitre / cloud-security）のトップページが正常に表示されるか
 - `index.html` のポータルカードリンクが全コースに正しく張られているか
 - 相対パス整合性（`../index.html` で親に戻れるか）
 - 各ページの `<head>` に `favicon/head-snippet.html` 相当の記述があるか
@@ -265,7 +275,7 @@ npx serve .
 
 **CSS を変更した場合：**
 - [ ] 変更したページをブラウザで表示し、崩れがないか確認
-- [ ] `base.css` を変更した場合は全コース（aaism/ccaf/cissp/mitre）のトップページも確認
+- [ ] `base.css` を変更した場合は全コース（aaism/ccaf/cissp/pmp/mitre/cloud-security）のトップページも確認
 - [ ] ブラウザ幅を 375px 程度に縮めてモバイル表示を確認
 
 **JavaScript を変更した場合：**
@@ -305,6 +315,7 @@ npx serve .
 - **AAISM**: 公開動画および NIST AI RMF 等の公開情報に基づく
 - **CCA-F**: Anthropic 公式試験ガイドと公開技術ドキュメントに基づく
 - **CISSP**: (ISC)² CBK（全8ドメイン）の公開情報に基づく
+- **PMP**: PMI の試験内容の概要（ECO 2026）と公開文書に基づく。PMBOK ガイド本文は使っていない。PMP・PMBOK は PMI の登録商標
 - **MITRE ATT&CK**: ATT&CK Enterprise v19 の公開情報に基づく。ATT&CK® は The MITRE Corporation の登録商標
 
 規格名・法令名・固有名詞は各発行体に帰属する。最新の仕様・受験要項は各公式情報で最終確認すること。
