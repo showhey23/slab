@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PMP 演習クイズ｜ECO 2026 対応 180問</title>
+<meta name="description" content="2026年7月からの PMP 試験に対応したオリジナル演習180問。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="css/quiz.css">
+<!-- favicon / brand icon (merged) -->
+<link rel="icon" href="../favicon/favicon.ico" sizes="any">
+<link rel="icon" href="../favicon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../favicon/apple-touch-icon.png">
+<link rel="manifest" href="../favicon/site.webmanifest">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="stylesheet" href="../assets/responsive.css">
+</head>
+<body>
+<div id="bar"></div>
+<header class="appbar">
+  <div class="brand"><span class="bt"><b>PMP</b> 演習クイズ</span><span class="bs">ECO 2026 · 180 Questions</span></div>
+  <div class="right"><a class="xlink" href="textbook.html">📖 Textbook</a><a class="xlink alt" href="index.html">Home</a><button class="ghostbtn" id="toSetup">設定に戻る</button></div>
+</header>
+
+<div class="wrap">
+
+  <!-- ===== SETUP ===== -->
+  <section class="screen active" id="setup">
+    <div class="eyebrow">PRACTICE / EXAM</div>
+    <h1 class="h1">出題条件を選んで開始<span class="en">SELECT DOMAIN · TYPE · MODE</span></h1>
+    <p class="lead">2026年7月からの試験範囲に沿ったオリジナル問題180問。問題数は、本試験の出題割合（People 33%・Process 41%・Business Environment 26%）に合わせています。進行はこの端末に自動で保存されます。</p>
+
+    <div class="notice resume" id="resumeBox" style="display:none"><span class="nic">↻</span><div class="ntxt"><b>途中の演習があります。</b> 前回の続きから始められます。<button type="button" class="ghostbtn" id="resumeBtn">続きから再開</button></div></div>
+
+    <div class="setbox">
+      <div class="fieldlbl">ドメイン（複数選択可）</div>
+      <div class="opts-row" id="domOpts"></div>
+
+      <div class="fieldlbl">難易度</div>
+      <div class="opts-row" id="diffOpts"></div>
+
+      <div class="fieldlbl">出題形式</div>
+      <div class="opts-row" id="typeOpts"></div>
+
+      <div class="fieldlbl">出題数</div>
+      <div class="seg" id="countSeg"></div>
+
+      <div class="fieldlbl">モード</div>
+      <div class="seg mode" id="modeSeg">
+        <button data-mode="practice" class="on">練習 ・ 即時解説</button>
+        <button data-mode="exam">試験 ・ 最後に採点</button>
+      </div>
+      <p class="modehint" id="modeHint">練習モード：1問ごとに正誤と解説をその場で確認できます。</p>
+
+      <div class="startbar">
+        <button class="startbtn" id="startBtn">演習を開始</button>
+        <div class="startmeta" id="startMeta"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUIZ ===== -->
+  <section class="screen" id="quiz">
+    <div class="qhead">
+      <div class="qcount"><b id="qNum">1</b> <span id="qTotal">/ 10</span></div>
+      <div class="qtrack"><i id="qProg"></i></div>
+      <div class="qcount mono" id="qScore"></div>
+    </div>
+    <div class="qcard">
+      <div class="qmeta" id="qMeta"></div>
+      <div id="qCase"></div>
+      <p class="stem" id="qStem"></p>
+      <div class="choices" id="qChoices"></div>
+      <button type="button" class="navbtn primary gradebtn" id="gradeBtn" style="display:none">この解答で採点する</button>
+      <div class="reveal" id="qReveal" aria-live="polite"></div>
+    </div>
+    <div class="navbar">
+      <button class="navbtn" id="prevBtn">← 前へ</button>
+      <span class="examnote" id="examNote"></span>
+      <span class="navspacer"></span>
+      <button class="navbtn primary" id="nextBtn">次へ →</button>
+      <button class="navbtn submit" id="submitBtn" style="display:none">採点する</button>
+    </div>
+  </section>
+
+  <!-- ===== RESULT ===== -->
+  <section class="screen" id="result">
+    <div class="eyebrow">RESULT</div>
+    <h1 class="h1" style="margin-bottom:24px">演習結果</h1>
+    <div class="scorewrap">
+      <div class="ring" id="ring"><div class="rc"><div class="rp" id="ringPct">0%</div><div class="rl">SCORE</div></div></div>
+      <div class="scoremeta">
+        <h2 id="resHead">お疲れさまでした</h2>
+        <p>正解 <span class="frac" id="resFrac">0 / 0</span> 問　・　<span id="resMode"></span></p>
+        <p id="resTip" style="margin-top:8px;color:var(--ink3)"></p>
+      </div>
+    </div>
+
+    <div class="subhead">ドメイン別の正答率</div>
+    <div class="dombreak" id="domBreak"></div>
+
+    <div class="subhead">解答の見直し</div>
+    <div class="review" id="reviewList"></div>
+
+    <div class="resbtns">
+      <button class="navbtn submit" id="retryBtn">同じ条件でもう一度</button>
+      <button class="navbtn" id="wrongBtn">間違えた問題だけ復習</button>
+      <button class="navbtn" id="backBtn">設定に戻る</button>
+    </div>
+  </section>
+
+</div>
+<footer>PMP 演習クイズ ・ 問題はすべてオリジナルで、実際の試験問題ではありません。PMI の公認教材ではありません。</footer>
+
+<script src="js/quiz-data.js"></script>
+<script src="js/quiz.js"></script>
+</body></html>
