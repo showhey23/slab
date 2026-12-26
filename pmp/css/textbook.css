@@ -409,6 +409,7 @@ section{scroll-margin-top:calc(var(--appbar) + 14px)}
 .fig path{fill:none;stroke-width:2.5}
 .fig .ax{stroke:var(--line2);stroke-width:1.5}
 .fig .pv{stroke:var(--sky)}.fig .ac{stroke:var(--rose)}.fig .ev{stroke:var(--emerald)}
+.fig .bdone{fill:var(--card2);stroke:var(--line2)}.fig .bwait{fill:var(--rose);fill-opacity:.35;stroke:var(--rose)}.fig .bdev{fill:var(--sky-d);stroke:var(--sky)}
 .fig .now{stroke:var(--ink4);stroke-width:1.5;stroke-dasharray:5 5}
 .fig .dpv{fill:var(--sky)}.fig .dev{fill:var(--emerald)}
 .fig .lk path{stroke:var(--ink4);stroke-width:2}
