@@ -27,7 +27,7 @@ GitHub Pages で公開するサイバーセキュリティ学習プラットフ�
 - **aaism** — AI Security Management 資格学習（AIガバナンス・リスク・セキュリティ、テキスト + 199問クイズ）
 - **ccaf** — Claude 認定資格学習（`associate/` と `architect/` の2トラック、各テキスト + クイズ）
 - **cissp** — CISSP 資格学習（(ISC)² CBK 全8ドメイン、テキスト + 400問クイズ）
-- **pmp** — PMP 資格学習（PMI の ECO 2026、3ドメイン26タスク、テキスト + 180問クイズ）
+- **pmp** — PMP 資格学習（PMI の ECO 2026、3ドメイン26タスク、テキスト + 300問クイズ）
 - **mitre** — MITRE ATT&CK 可視化学習（Enterprise v19、2D/2.5D/3D/586テクニック図解）
 - **cloud-security** — AWS・Azure セキュリティ設計図帳
 
