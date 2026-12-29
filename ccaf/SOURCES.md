@@ -3,7 +3,7 @@
 このファイルは `ccaf/` 配下の教材が依拠する情報源の管理台帳である。
 **教材中のすべての事実記述は、ここに登録された出典 ID を持たなければならない。**
 
-最終更新：2026-12-11
+最終更新：2026-12-30
 
 ---
 
@@ -30,17 +30,22 @@
 
 | ID | 出典 | 版・日付 | 取得日 | 主に何を確定したか |
 |---|---|---|---|---|
-| `P-EXAM-01` | Claude Certified Associate – Foundations Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | **Version 1.1 / 2026-12-07 発効** | 2026-12-11 | Associate の6ドメイン・19目標・出題形式・採点・規則・公式サンプル問題3問 |
-| `P-EXAM-02` | Claude Certified Architect – Foundations Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) | **Version 1.2 / 2026年12月** | 2026-12-11 | Architect の5ドメイン・26タスクステートメント・6シナリオ・公式サンプル問題・In/Out of Scope |
+| `P-EXAM-01` | Claude Certified Associate – Foundations Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161305/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | **Version 1.1 / 2026-12-07 発効** | 2026-12-11 | Associate の6ドメイン・19目標・出題形式・採点・規則・公式サンプル問題3問 |
+| `P-EXAM-02` | Claude Certified Architect – Foundations Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161298/Claude_Certified_Architect_-_Foundations_Exam_Guide_v1.2.pdf) | **Version 1.2 / 2026年12月** | 2026-12-11 | Architect の5ドメイン・26タスクステートメント・6シナリオ・公式サンプル問題・In/Out of Scope |
 | `P-EXAM-07` | 【旧版】Associate Exam Guide | Version 1.0 / July 2026 | 2026-08-26 | 教材に残した旧版のサンプル問題3問と、その解説の根拠 |
 | `P-EXAM-08` | 【旧版】Architect Exam Guide | Version 0.2 / June 30 2026 | 2026-08-26 | 差分の照合用 |
-| `P-EXAM-09` | Claude Certified Developer – Foundations Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | Version 1.1 | 2026-12-11 | 入口ページの案内（問題数・配点） |
-| `P-EXAM-10` | Claude Certified Developer – Professional Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794947325/Claude_Certified_Developer-Professional_Exam_Guide.pdf) | Version 1.0（2026-11 新設） | 2026-12-11 | 同上 |
-| `P-EXAM-11` | Claude Certified Architect – Professional Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf) | Version 1.1 | 2026-12-11 | 同上 |
+| `P-EXAM-09` | Claude Certified Developer – Foundations Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161303/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) | Version 1.1 | 2026-12-11 | 入口ページの案内（問題数・配点） |
+| `P-EXAM-10` | Claude Certified Developer – Professional Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161300/Claude_Certified_Developer-Professional_Exam_Guide.pdf) | Version 1.0（2026-11 新設） | 2026-12-11 | 同上 |
+| `P-EXAM-11` | Claude Certified Architect – Professional Exam Guide<br>[PDF](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161304/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf) | Version 1.1 | 2026-12-11 | 同上 |
 | `P-EXAM-12` | Who can take a Claude certification exam — Anthropic Partner Academy<br>[https://anthropic-partners.skilljar.com/page/certification-eligibility](https://anthropic-partners.skilljar.com/page/certification-eligibility) | — | 2026-12-11 | 受験資格 |
+| `P-EXAM-13` | 本人確認書類について — ピアソンVUE（日本語ページ）<br>[https://www.pearsonvue.com/jp/ja/test-takers/tutorial/identification-1.html](https://www.pearsonvue.com/jp/ja/test-takers/tutorial/identification-1.html) | 2026-09-15 更新 | 2026-12-30 | 国内受験の身分証、ローマ字登録と日本語書類の読み合わせ、年末年始の休業 |
+| `P-EXAM-14` | Associate 試験ガイド（日本語版）<br>[PDF](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161301/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7_Japanese.pdf) | バージョン1.1 | 2026-12-30 | 日本語の用語 |
+| `P-EXAM-15` | Architect 試験ガイド（日本語版）<br>[PDF](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161299/Claude_Certified_Architect_-_Foundations_Exam_Guide_v1.2_Japanese.pdf) | 1.2（2026年12月） | 2026-12-30 | 日本語の用語 |
 | `P-EXAM-04` | Claude Certification Program by Anthropic — Pearson VUE<br>[https://www.pearsonvue.com/us/en/anthropic.html](https://www.pearsonvue.com/us/en/anthropic.html) | — | 2026-12-11 | 4試験の**正式な試験コード**、再受験待機期間、テストセンターの変更期限 |
 | `P-EXAM-05` | Earn your Claude certification — Anthropic Partner Academy<br>[https://anthropic-partners.skilljar.com/page/partner-certifications](https://anthropic-partners.skilljar.com/page/partner-certifications) | — | 2026-12-11 | 4試験の対象ロール・価格・Associate はパートナー階層要件に算入されない旨 |
 | `P-EXAM-06` | FAQ – Certifications — Anthropic Partner Academy<br>[https://anthropic-partners.skilljar.com/page/faq-certifications](https://anthropic-partners.skilljar.com/page/faq-certifications) | — | 2026-12-11 | **受験資格（パートナー限定）**、年齢要件、更新プロセス、階層別割引、提供言語 |
+
+**2026-12-30 の確認**：公式ページの PDF が 2026-12-25 に差し替わった。5試験の英語版を旧ファイルと単語単位で照合し、**差は配慮申請の URL 1か所だけ**だった（出題範囲・配点・版の表記は同じ）。リンクは新しい URL に替えた。`P-EXAM-04`・`05`・`06` も同日に読み直し、価格・合格点・再受験・期限に変更はない。
 
 ### P-EXAM から確定した事実
 
@@ -62,8 +67,15 @@
 - 言語は**英語・日本語**（予約時に選ぶ。氏名はローマ字で登録）
 - 変更・取り消し：OnVUE は1時間前、テストセンターは48時間前まで
 - 2026-11-12 から、Partner Academy の SSO で Pearson に入り、Pearson で支払う
-- 割引：Registered・Certified は定価、Select・Preferred・Global Premier は50%引き、Global Premier は 2026-12-31 まで全額引き
+- 割引：Registered・Certified は定価、Select・Preferred・Global Premier は50%引き、Global Premier の全額引きは 2026-12-31 で終わり、以後は50%引き
 - 公式の模擬試験は提供されていない
+
+**日本で受けるとき**（2026-12-30 確認）
+- 氏名はローマ字。自分で変えられるのは**年1回**（`P-EXAM-06`。旧記述「1回だけ」を訂正）
+- 英語で予約した後に日本語へ変えるには、取り消して予約し直す。翻訳ツールは使えない（`P-EXAM-06`）
+- 国内の身分証は、顔写真付きの政府発行のもの1点（有効期限内の原本、デジタル不可）。ローマ字登録と日本語書類は読み合わせで確認（`P-EXAM-13`。ピアソン共通の案内で、試験ごとに違いうる）
+- 2026-12-29〜2027-01-03 は、国内テストセンターと日本語対応監督員の OnVUE が休業（`P-EXAM-13`）。**この期間を過ぎたら教材の行を直す**
+- 未確認：日本語で受ける場合に第二言語の時間延長を使えるか。本番の訳語が日本語版ガイドと同じか
 
 **受験資格**（`P-EXAM-06`／`P-EXAM-12`）：Claude Partner Network の加盟組織に所属し、会社のメールアドレスで登録する。18歳以上
 
@@ -84,14 +96,16 @@
 | `P-DOC-05` | Prompting best practices<br>[https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) | 2026-12-11 | プロンプト技法の公式リファレンス（明確・文脈・例示・XML構造・ロール・思考・エージェント系） |
 | `P-DOC-06` | Prompt engineering overview<br>[https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | 2026-12-11 | プロンプトエンジニアリング着手前の前提（成功基準の定義・評価の用意） |
 
-**モデルラインナップ**（`P-DOC-01`、2026-12-11 時点）
+**モデルラインナップ**（`P-DOC-01`、2026-12-30 時点。Opus 5.6・Sonnet 5.6 は 2026-12-21 公開）
 
 | モデル | Claude API ID | コンテキスト | 最大出力 | 入力 $/MTok | 出力 $/MTok | 相対レイテンシ |
 |---|---|---|---|---|---|---|
 | Claude Fable 5.2 | `claude-fable-5-2` | 1M | 128K | $8 | $40 | Moderate |
-| Claude Opus 5.5 | `claude-opus-5-5` | 1M | 128K | $4 | $20 | Moderate |
-| Claude Sonnet 5.5 | `claude-sonnet-5-5` | 1M | 128K | $2 | $10 | Fast |
+| Claude Opus 5.6 | `claude-opus-5-6` | 1M | 128K | $4 | $20 | Moderate |
+| Claude Sonnet 5.6 | `claude-sonnet-5-6` | 1M | 128K | $2 | $10 | Fast |
 | Claude Haiku 5.5 | `claude-haiku-5-5` | 1M | 128K | $0.10〜 | $0.50〜 | Fastest |
+
+既定の effort（API）：Fable 5.2 は `high`、Opus 5.6・Sonnet 5.6・Haiku 5.5 は `medium`。Fable 5.2・Opus 5.6・Sonnet 5.6 は thinking が常に有効。
 
 教材には価格とコンテキスト長を載せない（試験ガイド v1.1 が、数値の暗記を問わないと明記したため）。
 
@@ -102,12 +116,14 @@
 | `P-DOC-37` | [Use skills in Claude — Claude Help Center](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | Skills は全プランで使え、コード実行が要る。共有は Team / Enterprise |
 | `P-DOC-38` | [Use incognito chats — Claude Help Center](https://support.claude.com/en/articles/12260368-use-incognito-chats) | シークレットチャットは履歴・メモリに残らない。既定30日保持。Project では使えない |
 | `P-DOC-39` | [Change the model, effort, and thinking settings — Claude Help Center](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) | effort の5段階、thinking が常に有効なモデル |
-| `P-DOC-41` | [Define tools — Claude Platform Docs](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools) | `tool_choice` の `any`・強制は Fable 5.2・Opus 5.5・Sonnet 5.5 などで 400 エラー。Haiku 5.5 は対応 |
+| `P-DOC-41` | [Define tools — Claude Platform Docs](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools) | `tool_choice` の `any`・強制は Fable 5.2・Opus 5.6・5.5・Sonnet 5.6・5.5 などで 400 エラー（2026-12-30 確認）。Haiku 5.5 は対応 |
+| `P-DOC-42` | [Handling stop reasons — Claude Platform Docs](https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons) | `schema_enforcement_failed`：出力がスキーマと一致しなかったとき。応答を捨て、ツールは実行しない（2026-12-30 取得） |
+| `P-DOC-43` | [Troubleshooting structured outputs — Claude Platform Docs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting) | まれにスキーマと一致しない。5.5 より後のモデルは上の stop reason で知らせることがある。拒否・打ち切りでも崩れる（2026-12-30 取得） |
 
 `P-DOC-15` は Hooks guide（https://code.claude.com/docs/en/hooks-guide）も参照した。
 
-公式のコスト最適化指針（`P-DOC-02`、2026-12-11 更新）：まず **Opus 5.5** から始め、effort を下げる・Sonnet 5.5・Haiku 5.5 を試して、**仕事1件あたりの費用**で比べる。旧記述（単純な仕事は Haiku、多くは Sonnet、最も複雑なものは Opus）は現行のページに無い。
-プロンプトキャッシュの読み取りは、Fable 5.2 が基準の 0.025 倍、Opus 5.5・Sonnet 5.5 が 0.05 倍、その他は 0.1 倍。Haiku 5.5 は 100,000 トークンを超えるプロンプトで単価が上がる。
+公式のコスト最適化指針（`P-DOC-02`、2026-12-30 確認）：まず **Opus 5.6** から始め、effort を下げる・Sonnet 5.6・Haiku 5.5 を試して、**仕事1件あたりの費用**で比べる。旧記述（単純な仕事は Haiku、多くは Sonnet、最も複雑なものは Opus）は現行のページに無い。
+プロンプトキャッシュの読み取りは、Fable 5.2 が基準の 0.025 倍、Opus 5.6・5.5 と Sonnet 5.6・5.5 が 0.05 倍、その他は 0.1 倍。Haiku 5.5 は 100,000 トークンを超えるプロンプトで単価が上がる。
 
 **バッチAPI**（`P-DOC-03`）
 - 入力・出力とも**標準価格の50%**
@@ -234,11 +250,12 @@
 | D-5 | MCP スコープの数 | プロジェクト（`.mcp.json`）と ユーザー（`~/.claude.json`）の**2つ**を提示（`P-EXAM-02` TS 2.4） | **Local / Project / User の3つ。**Local が既定（`P-DOC-13`） | 試験の設問は2択構造で問われる。3つ目（Local）の存在は補足 |
 | D-6 | スケジュール変更期限 | OnVUE は1時間前、テストセンターは48時間前（`P-EXAM-01` §9） | 同じ（`P-EXAM-04`） | **解消。**旧版の「24時間前」は古い |
 | D-7 | 結果通知の粒度 | Associate・Architect とも、合否＋スコア＋ドメイン別正答率（`P-EXAM-01`／`P-EXAM-02` v1.2） | — | **解消。**S-02 の報告は現行の試験ガイドと一致する |
-| D-8 | モデル階層 | v1.1 は「モデルの階層と effort」とだけ述べ、名前を挙げない（`P-EXAM-01` D3） | Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5（`P-DOC-01`） | 仕事に合う階層を選ぶ考え方で教える |
-| D-9 | `tool_choice` の強制 | `any` と特定ツールの強制で、必ずツールを呼ばせる（`P-EXAM-02` TS 2.3・4.3） | **Fable 5.2・Opus 5.5・Sonnet 5.5 などでは 400 エラー**。`auto`＋strict か structured outputs を使う（`P-DOC-41`） | 試験では試験ガイド。教科書とクイズの解説に注記 |
+| D-8 | モデル階層 | v1.1 は「モデルの階層と effort」とだけ述べ、名前を挙げない（`P-EXAM-01` D3） | Fable 5.2 / Opus 5.6 / Sonnet 5.6 / Haiku 5.5（`P-DOC-01`） | 仕事に合う階層を選ぶ考え方で教える |
+| D-9 | `tool_choice` の強制 | `any` と特定ツールの強制で、必ずツールを呼ばせる（`P-EXAM-02` TS 2.3・4.3） | **Fable 5.2・Opus 5.6・Sonnet 5.6 などでは 400 エラー**。`auto`＋strict か structured outputs を使う（`P-DOC-41`） | 試験では試験ガイド。教科書とクイズの解説に注記 |
 | D-10 | スキルの `allowed-tools` | ツールを**制限する**（`P-EXAM-02` TS 3.2） | **確認なしで使ってよい**ツールの指定。制限は `disallowed-tools`（`P-DOC-11`） | 同上 |
 | D-11 | `/memory` | 読み込まれたファイルを確かめる（`P-EXAM-02` TS 3.1） | 一覧と編集。読み込み状況は `/context`（`P-DOC-10`・`P-DOC-17`） | 差分表に記載 |
 | D-12 | MCP ツールの定義 | 接続時にすべて見つかり、コンテキストを使う（`P-EXAM-02` TS 2.4・5.1） | Claude Code は tool search で後から読む（`P-DOC-13`） | 差分表と 5.1 に記載 |
+| D-13 | スキーマ準拠 | tool_use＋JSON スキーマが最も確実で、構文エラーをなくせる（`P-EXAM-02` TS 4.3） | strict・structured outputs でも**まれに一致しない**（`P-DOC-42`・`P-DOC-43`） | 試験では試験ガイド。実装では `stop_reason` を確かめる |
 
 ### Associate 試験ガイド v1.0 → v1.1 の差分（`P-EXAM-07` vs `P-EXAM-01`、2026-12-11 照合）
 
@@ -277,6 +294,21 @@
 | `S-04` | alphajinsei「Claude certification 全冠 #ClaudeCode」<br>[https://qiita.com/alphajinsei/items/b8e54e2c6a860df8808f](https://qiita.com/alphajinsei/items/b8e54e2c6a860df8808f) | 2026-12-11 | **Associate を含む4試験の受験体験**（スコア、難易度序列、他試験との出題範囲の違い） |
 | `S-05` | サーバーワークスエンジニアブログ「Claude認定資格が4種類に拡大 — Associate/Developer/Architect Foundations/Architect Professional を試験ガイドから比較する」（2026-07-09）<br>[https://blog.serverworks.co.jp/anthropic-claude-certification-overview-2026-07-09](https://blog.serverworks.co.jp/anthropic-claude-certification-overview-2026-07-09) | 2026-12-11 | 4試験の比較。**一次情報の再掲部分（配点・価格・階層加算）の照合に使用** |
 | `S-06` | 佐藤賢治「Anthropic公式資格「CCAO-F」の勉強を始めた話 ― Claudeと一緒に合格ロードマップを作った」（note・2026-07-13）<br>[https://note.com/horizon_it00/n/n1f377d65406d](https://note.com/horizon_it00/n/n1f377d65406d) | 2026-12-11 | **未合格者による学習計画の記録**（合格体験記ではない点に注意）。日本語話者にとっての英語の壁 |
+| `S-07` | Claudeの資格をMuseで勉強して取りました — 狩野慎一郎 (note)<br>[https://note.com/kano_shinichiro/n/ndbaba06e0d82](https://note.com/kano_shinichiro/n/ndbaba06e0d82) | 2026-12-30 | 5試験を日本語で受験（835／882／768／736／793点）。所要時間、訳の印象、会場 |
+| `S-08` | Claude認定アーキテクト（CCAR-F）の勉強方法 — sal-blog<br>[https://sal-blog.com/claude-certified-architect-foundations/](https://sal-blog.com/claude-certified-architect-foundations/) | 2026-12-30 | CCAR-F 862点（2026-11-02、日本語・テストセンター）。氏名の変更、画面、学習法。⚠ Udemy で模擬試験を販売 |
+| `S-09` | ClaudeはClaudeで学べ〜CCAR-F合格体験記 — dora_e_m (note)<br>[https://note.com/dora_e_m/n/n2638806e904c](https://note.com/dora_e_m/n/n2638806e904c) | 2026-12-30 | CCAR-F 888点（日本語・テストセンター）。訳の印象、会場の検索 |
+| `S-10` | CCAR-Fをオンライン受験してきました — rgbkids (Qiita・2026-12-07)<br>[https://qiita.com/rgbkids/items/1d81307286b387450b0e](https://qiita.com/rgbkids/items/1d81307286b387450b0e) | 2026-12-30 | CCAR-F 合格（オンライン、受験言語の記載なし）。チェックインと監督 |
+| `S-11` | CCAR-P 日本語受験してきました — takeshi_Qiita (Qiita)<br>[https://qiita.com/takeshi_Qiita/items/a84c8eab09c878071daa](https://qiita.com/takeshi_Qiita/items/a84c8eab09c878071daa) | 2026-12-30 | CCAR-P 837点（日本語、改訂前）。訳の印象 |
+| `S-12` | Claude認定資格を全冠（5冠）したので所感と勉強法をご紹介 — NRI atlax blogs (2026-11-30)<br>[https://atlaxblogs.nri.co.jp/entry/20261130](https://atlaxblogs.nri.co.jp/entry/20261130) | 2026-12-30 | 5試験に合格（2026-11）。難易度の順、学習法 |
+| `S-13` | I passed Claude Certified Architect Foundations — Szymon Paluch<br>[https://szymonpaluch.com/blog/posts/claude-certified-architect-exam](https://szymonpaluch.com/blog/posts/claude-certified-architect-exam) | 2026-12-30 | CCAR-F 合格（2026-07-15、英語・オンライン）。⚠ 対策教材を販売 |
+| `S-14` | CCAO-F exam experiences — CertSafari<br>[https://www.certsafari.com/exam-experiences/anthropic/claude-certified-associate-foundations](https://www.certsafari.com/exam-experiences/anthropic/claude-certified-associate-foundations) | 2026-12-30 | CCAO-F の匿名投稿のうち、2026-12-07 以降の受験分。⚠ 匿名で、運営は対策問題サイト |
+
+### S-07〜S-14 の扱い（2026-12-30 追加）
+
+- 教材では、公式情報と分けた点線の枠「NOTES｜受験者の体験談（未検証）」だけに載せる。**事実の根拠には使わない**
+- 証言が割れる点（訳の質、難易度の順、複数選択の有無）は、割れていること自体を書く
+- 問題の内容にふれる記述は、守秘義務に配慮して載せない
+- 本文を読めず、使わなかった記事：Medium の3件（tuethu.lt、sridharcloud、ihor.sasovets）、Devoteam、TheScrumMaster
 
 ### S-01 からの引用（二次）
 
@@ -352,4 +384,5 @@
 - Anthropic の製品仕様は変化が速い。**`P-DOC` 系は3ヶ月ごとに再確認**する
 - 試験ガイドが改版されたら、**§4 の差分照合を再実行**する
 - **2026-12-11 に、`P-DOC` と `S` の全件を再確認した**（旧版の試験ガイド `P-EXAM-07`・`08` を除く）。`P-DOC-02`・`05`・`11`・`13`・`14`・`15` は長いため、`S` は引用した箇所を中心に、教材で使う部分だけを読んだ
+- **2026-12-30 に再確認したもの**：`P-EXAM-01`・`02`・`04`〜`06`・`09`〜`11`、`P-DOC-01`・`02`・`39`・`41`、教材の差分表の各行（`P-DOC-03`・`11`・`13`・`17`・`21` は該当箇所だけ）、`P-DOC-30`（新版 Projects の箇所だけ）。そのほかは 2026-12-11 のまま
 - 教材 HTML には出典 ID と取得日を埋め込み、再検証時にどのページを直すべきかを追跡可能にする

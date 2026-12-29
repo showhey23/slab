@@ -521,3 +521,27 @@ a.src.pd:hover{background:rgba(95,183,192,.22);border-color:var(--sky);color:#9B
 a.src.s2:hover{background:rgba(194,168,107,.24);border-color:var(--amber);color:#DCC894}
 a.src:hover::after{opacity:1}
 a.src:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+
+/* —— 未検証の体験談（公式情報と見分けるため、点線の枠にする） —— */
+.fieldnote{margin:24px 0 8px;padding:18px 20px;border:1.5px dashed var(--amber);border-radius:12px;background:var(--amber-d)}
+.fn-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:15px;color:var(--ink)}
+.fn-label{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--amber);border:1px solid var(--amber);border-radius:4px;padding:2px 8px}
+.fn-lead,.fn-foot{font-size:13px;line-height:1.85;color:var(--ink2);margin:10px 0 0}
+.fn-foot{padding-top:12px;margin-top:16px;border-top:1px dashed var(--amber)}
+.fieldnote h5{font-size:13.5px;color:var(--ink);margin:18px 0 8px}
+.fieldnote ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.fieldnote li{display:grid;grid-template-columns:112px 1fr;gap:12px;font-size:13px;line-height:1.8;color:var(--ink2);margin:0;padding:0}
+.fieldnote li::before{content:none}
+.fn-tag{font-size:11px;line-height:1.5;color:var(--ink3);padding-top:3px}
+.fieldnote li.split .fn-tag{color:var(--rose);font-weight:700}
+@media(max-width:620px){.fieldnote{padding:15px 14px}.fieldnote li{grid-template-columns:1fr;gap:1px}}
+
+/* —— スマホ幅の横はみ出し対策（grid・flex の子は既定で中身の幅より縮まない） —— */
+@media(max-width:760px){
+  .grid>*,.twocol>*,.sec-kicker>div,.scope>div,.axis .a>div,.crow>*{min-width:0}
+  main h1,main h2,main h5,main p,main .scope div,main .cv,main code{overflow-wrap:anywhere}
+  .cap-note{display:block}
+  /* 2列の表は画面幅に収める。3列以上は枠内の横スクロールのまま */
+  table.t:not(:has(tr>:nth-child(3))){min-width:0}
+  table.t:not(:has(tr>:nth-child(3))) :is(th,td){overflow-wrap:anywhere}
+}
